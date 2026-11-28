@@ -34,3 +34,9 @@ and give Claude the ZIP. Claude copies the changed files from it, runs the patch
 
 Every file in a book artifact should stay under 4 MB. Put images in the artifact's `figs/` (or `img/`) folder
 and reference them by path, not as data: URIs inside `index.html`.
+
+## Public edition link
+
+Every book artifact has a "Free public edition" link at the end of its top bar, pointing to its folder on
+https://faraosolutionsllc.github.io/oer/. A small script in the link removes it when the page is opened on github.io,
+so the site copy needs no change. When a new book is added, give its artifact the same link (copy it from any book).
