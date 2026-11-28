@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="t33-1 d33-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t33-1">Beef Quality Assurance injection zone in cattle</title>
+  <desc id="d33-1">A simplified side-view outline of a beef animal facing left. A gold triangle on the side of the neck, ahead of the shoulder, is labeled preferred injection zone for subcutaneous and intramuscular injections. The hindquarter, covering the top butt and round, is crosshatched in terracotta and labeled avoid, high-value cuts. Three rule boxes below read: choose products labeled for subcutaneous use when possible; no more than 10 cc per intramuscular site; space subcutaneous injections at least 4 inches apart.</desc>
+  <defs>
+    <pattern id="hatch33" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f6e3da"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#c85a32" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="900" height="560" fill="#f4f4f2"/>
+  <!-- Body outline -->
+  <path d="M150 150 L205 120 L240 130 L300 165 L380 150 L560 145 L690 150 L740 170 L760 215 L755 300 L740 330 L735 400 L710 400 L705 335 L640 340 L630 400 L605 400 L600 340 L420 345 L410 400 L385 400 L380 340 L330 335 L320 400 L295 400 L290 320 L265 290 L240 250 L200 240 L160 245 L130 225 L125 190 Z" fill="#ffffff" stroke="#3a3f47" stroke-width="4" stroke-linejoin="round"/>
+  <!-- ear and eye -->
+  <path d="M205 120 L225 100 L235 128" fill="#ffffff" stroke="#3a3f47" stroke-width="3"/>
+  <circle cx="175" cy="170" r="5" fill="#3a3f47"/>
+  <!-- Hindquarter avoid zone -->
+  <path d="M600 148 L690 150 L740 170 L760 215 L755 300 L740 330 L705 335 L640 340 L600 340 Z" fill="url(#hatch33)" stroke="#c85a32" stroke-width="3"/>
+  <!-- Neck injection triangle -->
+  <path d="M240 145 L325 170 L285 290 Z" fill="#c9a227" stroke="#1f3a5f" stroke-width="3"/>
+  <!-- Shoulder line -->
+  <path d="M330 168 Q345 250 330 330" fill="none" stroke="#3a3f47" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="345" y="300" font-size="14" fill="#3a3f47">shoulder</text>
+  <!-- Labels -->
+  <line x1="275" y1="200" x2="275" y2="70" stroke="#1f3a5f" stroke-width="2"/>
+  <rect x="60" y="22" width="430" height="48" rx="6" fill="#1f3a5f"/>
+  <text x="275" y="53" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">Preferred injection zone (SC and IM)</text>
+  <line x1="680" y1="230" x2="680" y2="70" stroke="#c85a32" stroke-width="2"/>
+  <rect x="530" y="22" width="320" height="48" rx="6" fill="#c85a32"/>
+  <text x="690" y="53" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">Avoid: high-value cuts</text>
+  <text x="680" y="262" font-size="15" fill="#3a3f47" text-anchor="middle">top butt, round</text>
+  <!-- Rule boxes -->
+  <rect x="40" y="440" width="260" height="96" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+  <text x="170" y="474" font-size="16" fill="#3a3f47" text-anchor="middle">Choose products</text>
+  <text x="170" y="496" font-size="16" fill="#3a3f47" text-anchor="middle">labeled for SC</text>
+  <text x="170" y="518" font-size="16" fill="#3a3f47" text-anchor="middle">when possible</text>
+  <rect x="320" y="440" width="260" height="96" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+  <text x="450" y="484" font-size="16" fill="#3a3f47" text-anchor="middle">No more than</text>
+  <text x="450" y="506" font-size="16" fill="#3a3f47" text-anchor="middle">10 cc per IM site</text>
+  <rect x="600" y="440" width="260" height="96" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+  <text x="730" y="474" font-size="16" fill="#3a3f47" text-anchor="middle">Space SC injections</text>
+  <text x="730" y="496" font-size="16" fill="#3a3f47" text-anchor="middle">at least 4 inches</text>
+  <text x="730" y="518" font-size="16" fill="#3a3f47" text-anchor="middle">apart</text>
+</svg>

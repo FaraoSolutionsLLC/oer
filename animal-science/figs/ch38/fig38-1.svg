@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="t381 d381" font-family="Helvetica, Arial, sans-serif">
+  <title id="t381">Body condition score scales and typical target ranges by species</title>
+  <desc id="d381">Five horizontal scale bars, thin at left and fat at right. Beef cattle: scale 1 to 9, target band 5 to 6. Dairy cattle: scale 1 to 5, target about 3.5, acceptable 3.25 to 3.75 at calving and dry-off. Sheep: scale 1 to 5, most of the flock 2 to 4, lambing target 3 to 4. Goats: scale 1 to 5, healthy range 2.5 to 4.0. Swine: scale 1 to 5, 3 is average or normal. The same number means different condition on different scales.</desc>
+  <rect width="960" height="560" fill="#f4f4f2"/>
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f3a5f">Body condition score: same idea, different scales</text>
+  <text x="250" y="70" font-size="15" fill="#3a3f47">◀ thinner</text>
+  <text x="900" y="70" text-anchor="end" font-size="15" fill="#3a3f47">fatter ▶</text>
+  <!-- bars from x=250 to x=900 (650 px) -->
+  <g font-size="16" fill="#3a3f47">
+    <!-- Beef 1-9: 81.25 px per unit -->
+    <text x="30" y="115" font-weight="bold" fill="#1f3a5f">Beef cattle</text><text x="30" y="135" font-size="14">scale 1–9</text>
+    <rect x="250" y="95" width="650" height="34" fill="#ffffff" stroke="#3a3f47"/>
+    <rect x="575" y="95" width="81" height="34" fill="#4a6b53"/>
+    <text x="615" y="118" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">5–6</text>
+    <g font-size="13" text-anchor="middle"><text x="250" y="148">1</text><text x="331" y="148">2</text><text x="412" y="148">3</text><text x="494" y="148">4</text><text x="575" y="148">5</text><text x="656" y="148">6</text><text x="737" y="148">7</text><text x="819" y="148">8</text><text x="900" y="148">9</text></g>
+    <!-- Dairy 1-5: 162.5 px per unit -->
+    <text x="30" y="200" font-weight="bold" fill="#1f3a5f">Dairy cattle</text><text x="30" y="220" font-size="14">scale 1–5 (¼ steps)</text>
+    <rect x="250" y="180" width="650" height="34" fill="#ffffff" stroke="#3a3f47"/>
+    <rect x="616" y="180" width="81" height="34" fill="#4a6b53"/>
+    <text x="656" y="203" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">~3.5</text>
+    <g font-size="13" text-anchor="middle"><text x="250" y="233">1</text><text x="412" y="233">2</text><text x="575" y="233">3</text><text x="737" y="233">4</text><text x="900" y="233">5</text></g>
+    <!-- Sheep -->
+    <text x="30" y="285" font-weight="bold" fill="#1f3a5f">Sheep</text><text x="30" y="305" font-size="14">scale 1–5</text>
+    <rect x="250" y="265" width="650" height="34" fill="#ffffff" stroke="#3a3f47"/>
+    <rect x="412" y="265" width="325" height="34" fill="#c9a227" opacity="0.55"/>
+    <rect x="575" y="265" width="162" height="34" fill="#4a6b53"/>
+    <text x="490" y="288" text-anchor="middle" fill="#1f3a5f" font-size="13">most of flock 2–4</text>
+    <text x="656" y="288" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">lambing 3–4</text>
+    <g font-size="13" text-anchor="middle"><text x="250" y="318">1</text><text x="412" y="318">2</text><text x="575" y="318">3</text><text x="737" y="318">4</text><text x="900" y="318">5</text></g>
+    <!-- Goats -->
+    <text x="30" y="370" font-weight="bold" fill="#1f3a5f">Goats</text><text x="30" y="390" font-size="14">scale 1–5 (½ steps)</text>
+    <rect x="250" y="350" width="650" height="34" fill="#ffffff" stroke="#3a3f47"/>
+    <rect x="494" y="350" width="243" height="34" fill="#4a6b53"/>
+    <text x="615" y="373" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold">healthy 2.5–4.0</text>
+    <g font-size="13" text-anchor="middle"><text x="250" y="403">1</text><text x="412" y="403">2</text><text x="575" y="403">3</text><text x="737" y="403">4</text><text x="900" y="403">5</text></g>
+    <!-- Swine -->
+    <text x="30" y="455" font-weight="bold" fill="#1f3a5f">Swine</text><text x="30" y="475" font-size="14">scale 1–5</text>
+    <rect x="250" y="435" width="650" height="34" fill="#ffffff" stroke="#3a3f47"/>
+    <rect x="535" y="435" width="80" height="34" fill="#4a6b53"/>
+    <text x="575" y="458" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="bold">3 average</text>
+    <g font-size="13" text-anchor="middle"><text x="250" y="488">1</text><text x="412" y="488">2</text><text x="575" y="488">3</text><text x="737" y="488">4</text><text x="900" y="488">5</text></g>
+  </g>
+  <text x="480" y="530" text-anchor="middle" font-size="14" fill="#3a3f47">Shaded bands are typical targets from extension sources; check the guide for your species and production stage.</text>
+</svg>

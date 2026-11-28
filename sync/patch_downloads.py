@@ -15,12 +15,19 @@ OLD = "window.claude&&window.claude.use){window.claude.use('downloads')"
 NEW = ("true){(window.claude&&window.claude.use?window.claude.use('downloads'):Promise.resolve("
        + FALLBACK + "))")
 
+# Pattern used by Introduction to Animal Science (reader with a Word button and a PDF link).
+OLD2 = 'try { if (window.claude && claude.use) claude.use("downloads").then(function (d) { dl = d; }, function () {}); } catch (e) {}'
+NEW2 = OLD2 + " if (!(window.claude && window.claude.use)) dl = " + FALLBACK + ";"
+
 path = sys.argv[1]
 text = open(path, encoding="utf-8").read()
-if NEW in text:
+if NEW in text or NEW2 in text:
     print(f"{path}: already patched")
 elif OLD in text:
     open(path, "w", encoding="utf-8").write(text.replace(OLD, NEW, 1))
+    print(f"{path}: patched")
+elif OLD2 in text:
+    open(path, "w", encoding="utf-8").write(text.replace(OLD2, NEW2, 1))
     print(f"{path}: patched")
 else:
     print(f"{path}: no Claude download code found (nothing to patch)")

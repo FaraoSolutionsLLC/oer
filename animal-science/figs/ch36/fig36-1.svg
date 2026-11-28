@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="t361 d361" font-family="Helvetica, Arial, sans-serif">
+  <title id="t361">Where a flush dairy's emissions come from and which agency watches each one</title>
+  <desc id="d361">Flow diagram. Manure moves from the freestall barn to a solid separator and then to a lagoon. From the lagoon, one path goes to a covered lagoon digester that sends biogas to renewable natural gas or electricity; another path sends lagoon water and separated solids to cropland. Labeled emissions: enteric methane from cows (state air board, CARB); VOCs from the silage pile and ammonia from housing (San Joaquin Valley air district); methane from an uncovered lagoon (CARB); nitrate leaching from cropland to groundwater (regional water board); and groundwater pumping for irrigation (local groundwater sustainability agency under SGMA).</desc>
+  <rect width="960" height="560" fill="#f4f4f2"/>
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f3a5f">One dairy, three kinds of environmental oversight</text>
+  <defs>
+    <marker id="a361" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a3f47"/></marker>
+  </defs>
+  <!-- process boxes -->
+  <g font-size="16" fill="#ffffff" text-anchor="middle">
+    <rect x="40" y="200" width="170" height="80" rx="8" fill="#1f3a5f"/>
+    <text x="125" y="236">Freestall barn</text><text x="125" y="258">(cows, feed lanes)</text>
+    <rect x="270" y="200" width="150" height="80" rx="8" fill="#1f3a5f"/>
+    <text x="345" y="236">Solid</text><text x="345" y="258">separator</text>
+    <rect x="480" y="200" width="160" height="80" rx="8" fill="#1f3a5f"/>
+    <text x="560" y="236">Lagoon</text><text x="560" y="258">(liquid storage)</text>
+    <rect x="720" y="110" width="200" height="80" rx="8" fill="#4a6b53"/>
+    <text x="820" y="144">Covered lagoon</text><text x="820" y="166">digester</text>
+    <rect x="720" y="320" width="200" height="80" rx="8" fill="#4a6b53"/>
+    <text x="820" y="354">Cropland</text><text x="820" y="376">(corn silage, forage)</text>
+    <rect x="40" y="380" width="170" height="70" rx="8" fill="#1f3a5f"/>
+    <text x="125" y="412">Silage pile</text><text x="125" y="432">(feed storage)</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#a361)">
+    <line x1="210" y1="240" x2="266" y2="240"/>
+    <line x1="420" y1="240" x2="476" y2="240"/>
+    <line x1="640" y1="225" x2="716" y2="160"/>
+    <line x1="640" y1="255" x2="716" y2="345"/>
+    <line x1="125" y1="380" x2="125" y2="284"/>
+    <line x1="345" y1="280" x2="716" y2="380"/>
+  </g>
+  <text x="520" y="330" font-size="14" fill="#3a3f47">separated solids</text>
+  <text x="652" y="300" font-size="14" fill="#3a3f47">water + nutrients</text>
+  <text x="820" y="92" text-anchor="middle" font-size="15" fill="#3a3f47">biogas → fuel or electricity</text>
+  <!-- emissions -->
+  <g font-size="14" fill="#3a3f47">
+    <rect x="40" y="70" width="200" height="74" rx="6" fill="#ffffff" stroke="#c85a32" stroke-width="2"/>
+    <text x="52" y="95" font-weight="bold" fill="#c85a32">Enteric methane</text>
+    <text x="52" y="115">from cows' belching</text>
+    <text x="52" y="135">Watched by: CARB</text>
+    <rect x="460" y="70" width="210" height="74" rx="6" fill="#ffffff" stroke="#c85a32" stroke-width="2"/>
+    <text x="472" y="95" font-weight="bold" fill="#c85a32">Manure methane</text>
+    <text x="472" y="115">from uncovered lagoon</text>
+    <text x="472" y="135">Watched by: CARB</text>
+    <rect x="250" y="470" width="300" height="74" rx="6" fill="#ffffff" stroke="#c9a227" stroke-width="2"/>
+    <text x="262" y="495" font-weight="bold" fill="#3a3f47">VOCs (silage) and ammonia (housing)</text>
+    <text x="262" y="515">form ozone and fine particles</text>
+    <text x="262" y="535">Watched by: Valley air district</text>
+    <rect x="640" y="430" width="300" height="74" rx="6" fill="#ffffff" stroke="#4a6b53" stroke-width="2"/>
+    <text x="652" y="455" font-weight="bold" fill="#4a6b53">Nitrate leaching; well pumping</text>
+    <text x="652" y="475">Water quality: regional water board</text>
+    <text x="652" y="495">Water quantity: local GSA (SGMA)</text>
+  </g>
+  <g stroke="#c85a32" stroke-width="2" stroke-dasharray="6 4" fill="none">
+    <line x1="125" y1="200" x2="125" y2="148"/>
+    <line x1="560" y1="200" x2="560" y2="148"/>
+  </g>
+  <g stroke="#c9a227" stroke-width="2" stroke-dasharray="6 4" fill="none">
+    <line x1="210" y1="430" x2="300" y2="468"/>
+  </g>
+  <g stroke="#4a6b53" stroke-width="2" stroke-dasharray="6 4" fill="none">
+    <line x1="820" y1="400" x2="820" y2="428"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-labelledby="t371 d371" font-family="Helvetica, Arial, sans-serif">
+  <title id="t371">Timeline of farm animal housing ballot measures, laws and court decisions, 2002 to 2026</title>
+  <desc id="d371">Ballot measures above the line: 2002 Florida Amendment 10 (pregnant pigs); 2006 Arizona Proposition 204 (pregnant pigs and veal calves); 2008 California Proposition 2, 63.4 percent yes; 2016 Massachusetts Question 3; 2018 California Proposition 12, 62.7 percent yes. Legislative, regulatory and court actions below the line: 2010 AB 1437 applies hen standard to all eggs sold in California; 2015 Proposition 2 takes effect; 2022 cage-free and 24 square foot sow standards take effect and CDFA adopts regulations; May 2023 Supreme Court upholds Proposition 12, 5 to 4; July 2023 pork enforcement begins, full compliance January 2024; July 2025 U.S. Department of Justice sues over California egg laws; March 2026 suit dismissed for lack of standing; April 2026 House passes farm bill aimed at state housing laws, Senate had not acted as of August 2026.</desc>
+  <rect width="1000" height="620" fill="#f4f4f2"/>
+  <text x="500" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f3a5f">Farm animal housing policy, 2002–2026</text>
+  <text x="40" y="70" font-size="15" font-weight="bold" fill="#1f3a5f">▲ Ballot measures (voters)</text>
+  <text x="40" y="600" font-size="15" font-weight="bold" fill="#4a6b53">▼ Legislature, agencies and courts</text>
+  <!-- axis 2002 at x=60, 2026 at x=940 : 36.67 px/yr -->
+  <line x1="50" y1="320" x2="950" y2="320" stroke="#3a3f47" stroke-width="4"/>
+  <g font-size="14" fill="#3a3f47" text-anchor="middle">
+    <text x="60" y="344">2002</text><text x="243" y="344">2007</text><text x="427" y="344">2012</text><text x="610" y="344">2017</text><text x="793" y="344">2022</text><text x="940" y="344">2026</text>
+  </g>
+  <!-- above: ballot -->
+  <g font-size="14" fill="#3a3f47">
+    <line x1="60" y1="320" x2="60" y2="230" stroke="#1f3a5f" stroke-width="2"/>
+    <circle cx="60" cy="320" r="7" fill="#1f3a5f"/>
+    <text x="52" y="200">2002 Florida</text><text x="52" y="218">Amendment 10</text>
+    <line x1="207" y1="320" x2="207" y2="150" stroke="#1f3a5f" stroke-width="2"/>
+    <circle cx="207" cy="320" r="7" fill="#1f3a5f"/>
+    <text x="160" y="120">2006 Arizona</text><text x="160" y="138">Prop 204</text>
+    <line x1="280" y1="320" x2="280" y2="250" stroke="#1f3a5f" stroke-width="2"/>
+    <circle cx="280" cy="320" r="9" fill="#c9a227" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="250" y="212" font-weight="bold" fill="#1f3a5f">2008 CA Prop 2</text><text x="250" y="230">63.4% yes</text>
+    <line x1="573" y1="320" x2="573" y2="150" stroke="#1f3a5f" stroke-width="2"/>
+    <circle cx="573" cy="320" r="7" fill="#1f3a5f"/>
+    <text x="520" y="120">2016 Massachusetts</text><text x="520" y="138">Question 3</text>
+    <line x1="647" y1="320" x2="647" y2="250" stroke="#1f3a5f" stroke-width="2"/>
+    <circle cx="647" cy="320" r="9" fill="#c9a227" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="622" y="212" font-weight="bold" fill="#1f3a5f">2018 CA Prop 12</text><text x="622" y="230">62.7% yes</text>
+  </g>
+  <!-- below: law, courts -->
+  <g font-size="14" fill="#3a3f47">
+    <line x1="353" y1="320" x2="353" y2="390" stroke="#4a6b53" stroke-width="2"/>
+    <rect x="347" y="314" width="12" height="12" fill="#4a6b53"/>
+    <text x="300" y="410">2010 AB 1437:</text><text x="300" y="428">all eggs sold in CA</text>
+    <line x1="537" y1="320" x2="537" y2="460" stroke="#4a6b53" stroke-width="2"/>
+    <rect x="531" y="314" width="12" height="12" fill="#4a6b53"/>
+    <text x="440" y="480">2015 Prop 2</text><text x="440" y="498">takes effect</text>
+    <line x1="793" y1="320" x2="793" y2="380" stroke="#4a6b53" stroke-width="2"/>
+    <rect x="787" y="314" width="12" height="12" fill="#4a6b53"/>
+    <text x="640" y="398">2022 cage-free + 24 sq ft</text><text x="640" y="416">sow rules; CDFA regulations</text>
+    <line x1="830" y1="320" x2="830" y2="450" stroke="#c85a32" stroke-width="2"/>
+    <rect x="824" y="314" width="12" height="12" fill="#c85a32"/>
+    <text x="700" y="468" fill="#c85a32" font-weight="bold">May 2023 Supreme Court</text><text x="700" y="486">upholds Prop 12 (5–4);</text><text x="700" y="504">pork enforced July 2023,</text><text x="700" y="522">full compliance Jan 2024</text>
+    <line x1="903" y1="320" x2="903" y2="380" stroke="#c85a32" stroke-width="2"/>
+    <rect x="897" y="314" width="12" height="12" fill="#c85a32"/>
+    <text x="852" y="396">2025 DOJ suit;</text><text x="852" y="414">dismissed 2026</text>
+    <line x1="940" y1="320" x2="940" y2="250" stroke="#4a6b53" stroke-width="2"/>
+    <rect x="934" y="314" width="12" height="12" fill="#4a6b53"/>
+    <text x="960" y="232" text-anchor="end">2026 House farm bill;</text><text x="960" y="250" text-anchor="end">Senate pending</text>
+  </g>
+  <g font-size="13" fill="#3a3f47">
+    <circle cx="560" cy="566" r="7" fill="#1f3a5f"/><text x="572" y="571">ballot measure</text>
+    <rect x="684" y="560" width="12" height="12" fill="#4a6b53"/><text x="702" y="571">law or regulation</text>
+    <rect x="836" y="560" width="12" height="12" fill="#c85a32"/><text x="854" y="571">court action</text>
+  </g>
+</svg>

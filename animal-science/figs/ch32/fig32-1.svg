@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="t32-1 d32-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t32-1">Biosecurity zones on a livestock premises</title>
+  <desc id="d32-1">A plan-view diagram drawn as nested zones. The outer band is the public road. Inside it is the perimeter buffer area, which holds the office, visitor parking, and the milk truck pickup point. Inside that, a heavy dashed boundary labeled line of separation encloses four animal-area boxes: animal housing, milking parlor, calf housing, and feed storage. One gate in the line is labeled access point and lists four stations: vehicle cleaning and disinfection, protective clothing, boot wash, and visitor log. An arrow shows a delivery truck stopping in the buffer area, and a second arrow shows a farm-only vehicle passing through the access point into the animal area.</desc>
+  <defs>
+    <marker id="ar32" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3a3f47"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="620" fill="#f4f4f2"/>
+  <!-- Public road band -->
+  <rect x="10" y="10" width="880" height="600" rx="10" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/>
+  <text x="30" y="40" font-size="18" fill="#3a3f47" font-weight="bold">Public road and neighbors</text>
+  <!-- Perimeter buffer area -->
+  <rect x="40" y="60" width="820" height="530" rx="10" fill="#e9eee9" stroke="#4a6b53" stroke-width="3"/>
+  <text x="60" y="88" font-size="18" fill="#4a6b53" font-weight="bold">Perimeter buffer area</text>
+  <!-- Buffer items -->
+  <rect x="60" y="110" width="150" height="56" rx="6" fill="#ffffff" stroke="#4a6b53" stroke-width="2"/>
+  <text x="135" y="144" font-size="15" fill="#3a3f47" text-anchor="middle">Office, parking</text>
+  <rect x="60" y="190" width="150" height="70" rx="6" fill="#ffffff" stroke="#4a6b53" stroke-width="2"/>
+  <text x="135" y="220" font-size="15" fill="#3a3f47" text-anchor="middle">Milk truck</text>
+  <text x="135" y="242" font-size="15" fill="#3a3f47" text-anchor="middle">pickup point</text>
+  <rect x="60" y="284" width="150" height="70" rx="6" fill="#ffffff" stroke="#4a6b53" stroke-width="2"/>
+  <text x="135" y="314" font-size="15" fill="#3a3f47" text-anchor="middle">Dead animal</text>
+  <text x="135" y="336" font-size="15" fill="#3a3f47" text-anchor="middle">pickup point</text>
+  <!-- Line of separation -->
+  <rect x="250" y="110" width="580" height="450" rx="10" fill="#ffffff" stroke="#1f3a5f" stroke-width="5" stroke-dasharray="16 8"/>
+  <text x="270" y="140" font-size="19" fill="#1f3a5f" font-weight="bold">Line of separation (animal areas)</text>
+  <!-- animal area boxes -->
+  <rect x="280" y="165" width="240" height="90" rx="8" fill="#1f3a5f"/>
+  <text x="400" y="216" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Animal housing</text>
+  <rect x="560" y="165" width="240" height="90" rx="8" fill="#1f3a5f"/>
+  <text x="680" y="216" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Milking parlor</text>
+  <rect x="280" y="280" width="240" height="90" rx="8" fill="#1f3a5f"/>
+  <text x="400" y="331" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Calf housing</text>
+  <rect x="560" y="280" width="240" height="90" rx="8" fill="#1f3a5f"/>
+  <text x="680" y="331" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Feed storage</text>
+  <!-- Access point (gap in line) -->
+  <rect x="236" y="430" width="30" height="80" fill="#c9a227" stroke="#3a3f47" stroke-width="2"/>
+  <rect x="280" y="400" width="300" height="140" rx="8" fill="#fbf5e1" stroke="#c9a227" stroke-width="3"/>
+  <text x="430" y="426" font-size="17" fill="#3a3f47" text-anchor="middle" font-weight="bold">Access point</text>
+  <text x="300" y="452" font-size="15" fill="#3a3f47">1. Vehicle clean and disinfect</text>
+  <text x="300" y="474" font-size="15" fill="#3a3f47">2. Protective clothing</text>
+  <text x="300" y="496" font-size="15" fill="#3a3f47">3. Boot wash, hand sanitizer</text>
+  <text x="300" y="518" font-size="15" fill="#3a3f47">4. Visitor log</text>
+  <!-- Arrows -->
+  <path d="M110 575 L110 380" stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#ar32)"/>
+  <text x="122" y="410" font-size="15" fill="#3a3f47">Delivery truck</text>
+  <text x="122" y="430" font-size="15" fill="#3a3f47">stops here</text>
+  <path d="M150 470 L230 470" stroke="#c85a32" stroke-width="4" fill="none" marker-end="url(#ar32)"/>
+  <text x="60" y="500" font-size="15" fill="#c85a32" font-weight="bold">Farm-only vehicle</text>
+  <text x="60" y="520" font-size="15" fill="#c85a32" font-weight="bold">enters only here</text>
+  <!-- Legend -->
+  <line x1="610" y1="420" x2="660" y2="420" stroke="#1f3a5f" stroke-width="5" stroke-dasharray="16 8"/>
+  <text x="670" y="425" font-size="15" fill="#3a3f47">= line of separation</text>
+  <rect x="610" y="445" width="20" height="20" fill="#e9eee9" stroke="#4a6b53" stroke-width="2"/>
+  <text x="640" y="461" font-size="15" fill="#3a3f47">= buffer area</text>
+  <rect x="610" y="480" width="20" height="20" fill="#1f3a5f"/>
+  <text x="640" y="496" font-size="15" fill="#3a3f47">= animal area</text>
+</svg>

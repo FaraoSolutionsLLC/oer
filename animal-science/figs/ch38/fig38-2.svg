@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="t382 d382" font-family="Helvetica, Arial, sans-serif">
+  <title id="t382">Hind-leg structure from the side and from the rear</title>
+  <desc id="d382">Top row, side view of the hind leg: post-legged with an almost straight line from hip through hock to hoof; correct with a moderate hock angle and slightly sloping pastern; sickle-hocked with a sharp hock angle so the foot sits forward under the body. Bottom row, rear view of both hind legs: cow-hocked with hocks turned in and toes out; correct with straight, wide-set legs; bow-legged with hocks turned out and toes in.</desc>
+  <rect width="960" height="600" fill="#f4f4f2"/>
+  <text x="480" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f3a5f">Hind-leg structure</text>
+  <text x="40" y="70" font-size="16" font-weight="bold" fill="#3a3f47">Side view</text>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="10">
+    <!-- post-legged -->
+    <polyline points="140,90 175,170 172,260 168,285 180,300" stroke="#c85a32"/>
+    <!-- correct -->
+    <polyline points="460,90 505,170 490,260 488,285 505,302" stroke="#4a6b53"/>
+    <!-- sickle -->
+    <polyline points="780,90 830,165 790,255 785,282 800,300" stroke="#c85a32"/>
+  </g>
+  <g fill="#1f3a5f"><circle cx="175" cy="170" r="8"/><circle cx="505" cy="170" r="8"/><circle cx="830" cy="165" r="8"/></g>
+  <g font-size="14" fill="#3a3f47">
+    <text x="190" y="175">hock</text><text x="520" y="175">hock</text><text x="845" y="170">hock</text>
+  </g>
+  <line x1="40" y1="306" x2="920" y2="306" stroke="#3a3f47" stroke-width="2"/>
+  <g font-size="16" text-anchor="middle" font-weight="bold">
+    <text x="165" y="332" fill="#c85a32">Post-legged (fault)</text>
+    <text x="490" y="332" fill="#4a6b53">Correct</text>
+    <text x="800" y="332" fill="#c85a32">Sickle-hocked (fault)</text>
+  </g>
+  <g font-size="14" text-anchor="middle" fill="#3a3f47">
+    <text x="165" y="352">too straight at the hock</text>
+    <text x="490" y="352">moderate set; slight pastern flex</text>
+    <text x="800" y="352">too much angle; foot set forward</text>
+  </g>
+  <text x="40" y="390" font-size="16" font-weight="bold" fill="#3a3f47">Rear view</text>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="9">
+    <!-- cow-hocked: hips wide, hocks close, feet out -->
+    <polyline points="120,400 150,470 120,550" stroke="#c85a32"/>
+    <polyline points="210,400 180,470 210,550" stroke="#c85a32"/>
+    <!-- correct -->
+    <polyline points="445,400 445,470 445,550" stroke="#4a6b53"/>
+    <polyline points="535,400 535,470 535,550" stroke="#4a6b53"/>
+    <!-- bow-legged: hocks out, feet in -->
+    <polyline points="770,400 745,470 775,550" stroke="#c85a32"/>
+    <polyline points="850,400 875,470 845,550" stroke="#c85a32"/>
+  </g>
+  <g font-size="16" text-anchor="middle" font-weight="bold">
+    <text x="165" y="585" fill="#c85a32">Cow-hocked (fault)</text>
+    <text x="490" y="585" fill="#4a6b53">Correct: straight, wide-set</text>
+    <text x="810" y="585" fill="#c85a32">Bow-legged (fault)</text>
+  </g>
+</svg>

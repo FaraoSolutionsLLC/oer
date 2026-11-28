@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-labelledby="t31-1 d31-1" font-family="Helvetica, Arial, sans-serif">
+<title id="t31-1">Normal rectal temperature and resting heart rate ranges by species</title>
+<desc id="d31-1">Two horizontal range-bar charts using Merck Veterinary Manual values. Top chart, normal rectal temperature in degrees Fahrenheit: Horse (mare) 99.1 to 100.8; Beef cow 98.0 to 102.4; Dairy cow 100.4 to 102.8; Sheep 100.9 to 103.8; Goat 101.3 to 103.5; Pig 101.6 to 103.6; Chicken (daytime) 105.0 to 109.4. Bottom chart, resting heart rate in beats per minute: Horse 28 to 40; Ox 36 to 60; Dairy cow 48 to 84; Sheep 70 to 80; Goat 70 to 80; Pig 70 to 120; adult chicken 250 to 300, shown as a note because it is off the scale. The horse has the lowest temperature and heart rate; the chicken has the highest of both.</desc>
+<rect width="900" height="760" fill="#f4f4f2"/>
+<text x="20" y="40" font-size="19" font-weight="bold" fill="#1f3a5f">A. Normal rectal temperature (°F)</text>
+<line x1="200.0" y1="60" x2="200.0" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="200.0" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">97</text>
+<line x1="294.3" y1="60" x2="294.3" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="294.3" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">99</text>
+<line x1="388.6" y1="60" x2="388.6" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="388.6" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">101</text>
+<line x1="482.9" y1="60" x2="482.9" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="482.9" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">103</text>
+<line x1="577.1" y1="60" x2="577.1" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="577.1" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">105</text>
+<line x1="671.4" y1="60" x2="671.4" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="671.4" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">107</text>
+<line x1="765.7" y1="60" x2="765.7" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="765.7" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">109</text>
+<line x1="860.0" y1="60" x2="860.0" y2="312" stroke="#c8c8c4" stroke-width="1"/>
+<text x="860.0" y="332" text-anchor="middle" font-size="14" fill="#3a3f47">111</text>
+<text x="530.0" y="354" text-anchor="middle" font-size="15" fill="#3a3f47">degrees Fahrenheit</text>
+<text x="190" y="83" text-anchor="end" font-size="15" fill="#3a3f47">Horse (mare)</text>
+<rect x="299.0" y="68" width="80.1" height="20" rx="4" fill="#1f3a5f"/>
+<text x="387.1" y="83" font-size="14" fill="#3a3f47">99.1–100.8</text>
+<text x="190" y="119" text-anchor="end" font-size="15" fill="#3a3f47">Beef cow</text>
+<rect x="247.1" y="104" width="207.4" height="20" rx="4" fill="#1f3a5f"/>
+<text x="462.6" y="119" font-size="14" fill="#3a3f47">98.0–102.4</text>
+<text x="190" y="155" text-anchor="end" font-size="15" fill="#3a3f47">Dairy cow</text>
+<rect x="360.3" y="140" width="113.1" height="20" rx="4" fill="#1f3a5f"/>
+<text x="481.4" y="155" font-size="14" fill="#3a3f47">100.4–102.8</text>
+<text x="190" y="191" text-anchor="end" font-size="15" fill="#3a3f47">Sheep</text>
+<rect x="383.9" y="176" width="136.7" height="20" rx="4" fill="#1f3a5f"/>
+<text x="528.6" y="191" font-size="14" fill="#3a3f47">100.9–103.8</text>
+<text x="190" y="227" text-anchor="end" font-size="15" fill="#3a3f47">Goat</text>
+<rect x="402.7" y="212" width="103.7" height="20" rx="4" fill="#1f3a5f"/>
+<text x="514.4" y="227" font-size="14" fill="#3a3f47">101.3–103.5</text>
+<text x="190" y="263" text-anchor="end" font-size="15" fill="#3a3f47">Pig</text>
+<rect x="416.9" y="248" width="94.3" height="20" rx="4" fill="#1f3a5f"/>
+<text x="519.1" y="263" font-size="14" fill="#3a3f47">101.6–103.6</text>
+<text x="190" y="299" text-anchor="end" font-size="15" fill="#3a3f47">Chicken (daytime)</text>
+<rect x="577.1" y="284" width="207.4" height="20" rx="4" fill="#1f3a5f"/>
+<text x="792.6" y="299" font-size="14" fill="#3a3f47">105.0–109.4</text>
+<text x="20" y="402" font-size="19" font-weight="bold" fill="#1f3a5f">B. Resting heart rate (beats per minute)</text>
+<line x1="200.0" y1="422" x2="200.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="200.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">20</text>
+<line x1="310.0" y1="422" x2="310.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="310.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">40</text>
+<line x1="420.0" y1="422" x2="420.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="420.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">60</text>
+<line x1="530.0" y1="422" x2="530.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="530.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">80</text>
+<line x1="640.0" y1="422" x2="640.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="640.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">100</text>
+<line x1="750.0" y1="422" x2="750.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="750.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">120</text>
+<line x1="860.0" y1="422" x2="860.0" y2="638" stroke="#c8c8c4" stroke-width="1"/>
+<text x="860.0" y="658" text-anchor="middle" font-size="14" fill="#3a3f47">140</text>
+<text x="530.0" y="680" text-anchor="middle" font-size="15" fill="#3a3f47">beats per minute</text>
+<text x="190" y="445" text-anchor="end" font-size="15" fill="#3a3f47">Horse</text>
+<rect x="244.0" y="430" width="66.0" height="20" rx="4" fill="#c85a32"/>
+<text x="318.0" y="445" font-size="14" fill="#3a3f47">28–40</text>
+<text x="190" y="481" text-anchor="end" font-size="15" fill="#3a3f47">Ox</text>
+<rect x="288.0" y="466" width="132.0" height="20" rx="4" fill="#c85a32"/>
+<text x="428.0" y="481" font-size="14" fill="#3a3f47">36–60</text>
+<text x="190" y="517" text-anchor="end" font-size="15" fill="#3a3f47">Dairy cow</text>
+<rect x="354.0" y="502" width="198.0" height="20" rx="4" fill="#c85a32"/>
+<text x="560.0" y="517" font-size="14" fill="#3a3f47">48–84</text>
+<text x="190" y="553" text-anchor="end" font-size="15" fill="#3a3f47">Sheep</text>
+<rect x="475.0" y="538" width="55.0" height="20" rx="4" fill="#c85a32"/>
+<text x="538.0" y="553" font-size="14" fill="#3a3f47">70–80</text>
+<text x="190" y="589" text-anchor="end" font-size="15" fill="#3a3f47">Goat</text>
+<rect x="475.0" y="574" width="55.0" height="20" rx="4" fill="#c85a32"/>
+<text x="538.0" y="589" font-size="14" fill="#3a3f47">70–80</text>
+<text x="190" y="625" text-anchor="end" font-size="15" fill="#3a3f47">Pig</text>
+<rect x="475.0" y="610" width="275.0" height="20" rx="4" fill="#c85a32"/>
+<text x="758.0" y="625" font-size="14" fill="#3a3f47">70–120</text>
+<text x="200" y="708" font-size="15" fill="#3a3f47">Adult chicken: 250–300 beats per minute (off this scale).</text>
+<text x="20" y="745" font-size="14" fill="#3a3f47">Data: Merck Veterinary Manual tables, adapted from Dukes’ Physiology of Domestic Animals (12th ed., 2004).</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" role="img" aria-labelledby="t391 d391" font-family="Helvetica, Arial, sans-serif">
+  <title id="t391">Beef quality grade by marbling, and the quality grade by yield grade grid</title>
+  <desc id="d391">Left panel: marbling degrees for A-maturity beef carcasses, from top: abundant, moderately abundant and slightly abundant are Prime; moderate is high Choice; modest is average Choice; small is low Choice; slight is Select; traces and practically devoid are Standard. Right panel: a grid with yield grades 1 to 5 as columns and quality grades Prime, Choice, Select and Standard as rows. Prime and Choice cells in yield grades 1 to 3 are marked with a plus sign as typical premium direction, except Choice yield grade 3, marked base. Yield grade 4 and 5 cells and all Select and Standard cells are marked with a minus sign as typical discount direction. A note says amounts vary by buyer and week.</desc>
+  <rect width="1000" height="600" fill="#f4f4f2"/>
+  <text x="500" y="34" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f3a5f">Beef carcass grades: marbling sets quality; the grid sets value</text>
+  <!-- Left panel -->
+  <text x="40" y="74" font-size="16" font-weight="bold" fill="#3a3f47">Marbling (A maturity, under 30 months)</text>
+  <g font-size="15">
+    <rect x="40" y="90" width="220" height="132" fill="#1f3a5f"/>
+    <text x="52" y="118" fill="#fff">Abundant</text><text x="52" y="160" fill="#fff">Moderately abundant</text><text x="52" y="202" fill="#fff">Slightly abundant</text>
+    <rect x="260" y="90" width="150" height="132" fill="#1f3a5f" stroke="#f4f4f2"/>
+    <text x="335" y="162" text-anchor="middle" fill="#fff" font-weight="bold">PRIME</text>
+    <rect x="40" y="222" width="220" height="132" fill="#4a6b53"/>
+    <text x="52" y="250" fill="#fff">Moderate</text><text x="52" y="292" fill="#fff">Modest</text><text x="52" y="334" fill="#fff">Small</text>
+    <rect x="260" y="222" width="150" height="44" fill="#4a6b53" stroke="#f4f4f2"/><text x="335" y="250" text-anchor="middle" fill="#fff">High Choice</text>
+    <rect x="260" y="266" width="150" height="44" fill="#4a6b53" stroke="#f4f4f2"/><text x="335" y="294" text-anchor="middle" fill="#fff">Avg. Choice</text>
+    <rect x="260" y="310" width="150" height="44" fill="#4a6b53" stroke="#f4f4f2"/><text x="335" y="338" text-anchor="middle" fill="#fff">Low Choice</text>
+    <rect x="40" y="354" width="220" height="44" fill="#c9a227"/>
+    <text x="52" y="382" fill="#1f3a5f">Slight</text>
+    <rect x="260" y="354" width="150" height="44" fill="#c9a227" stroke="#f4f4f2"/><text x="335" y="382" text-anchor="middle" fill="#1f3a5f" font-weight="bold">SELECT</text>
+    <rect x="40" y="398" width="220" height="88" fill="#c85a32"/>
+    <text x="52" y="426" fill="#fff">Traces</text><text x="52" y="468" fill="#fff">Practically devoid</text>
+    <rect x="260" y="398" width="150" height="88" fill="#c85a32" stroke="#f4f4f2"/><text x="335" y="448" text-anchor="middle" fill="#fff" font-weight="bold">STANDARD</text>
+  </g>
+  <text x="40" y="512" font-size="14" fill="#3a3f47">▲ more marbling</text>
+  <text x="40" y="532" font-size="14" fill="#3a3f47">Older carcasses need more marbling for the same grade.</text>
+  <!-- Right panel grid -->
+  <text x="470" y="74" font-size="16" font-weight="bold" fill="#3a3f47">Quality grade × yield grade (typical price direction)</text>
+  <g font-size="15" fill="#3a3f47" text-anchor="middle">
+    <text x="625" y="112">YG 1</text><text x="715" y="112">YG 2</text><text x="805" y="112">YG 3</text><text x="895" y="112">YG 4</text><text x="975" y="112" text-anchor="end">YG 5</text>
+  </g>
+  <g font-size="15" fill="#3a3f47">
+    <text x="470" y="160">Prime</text><text x="470" y="240">Choice</text><text x="470" y="320">Select</text><text x="470" y="400">Standard</text>
+  </g>
+  <g stroke="#f4f4f2" stroke-width="3" font-size="22" font-weight="bold" text-anchor="middle">
+    <!-- row Prime y=125 -->
+    <rect x="580" y="125" width="90" height="70" fill="#4a6b53"/><text x="625" y="168" fill="#fff" stroke="none">+</text>
+    <rect x="670" y="125" width="90" height="70" fill="#4a6b53"/><text x="715" y="168" fill="#fff" stroke="none">+</text>
+    <rect x="760" y="125" width="90" height="70" fill="#4a6b53"/><text x="805" y="168" fill="#fff" stroke="none">+</text>
+    <rect x="850" y="125" width="90" height="70" fill="#c85a32"/><text x="895" y="168" fill="#fff" stroke="none">−</text>
+    <rect x="940" y="125" width="50" height="70" fill="#c85a32"/><text x="965" y="168" fill="#fff" stroke="none">−</text>
+    <!-- row Choice y=205 -->
+    <rect x="580" y="205" width="90" height="70" fill="#4a6b53"/><text x="625" y="248" fill="#fff" stroke="none">+</text>
+    <rect x="670" y="205" width="90" height="70" fill="#4a6b53"/><text x="715" y="248" fill="#fff" stroke="none">+</text>
+    <rect x="760" y="205" width="90" height="70" fill="#ffffff" stroke="#1f3a5f"/><text x="805" y="246" fill="#1f3a5f" stroke="none" font-size="16">base</text>
+    <rect x="850" y="205" width="90" height="70" fill="#c85a32"/><text x="895" y="248" fill="#fff" stroke="none">−</text>
+    <rect x="940" y="205" width="50" height="70" fill="#c85a32"/><text x="965" y="248" fill="#fff" stroke="none">−</text>
+    <!-- Select y=285 -->
+    <rect x="580" y="285" width="90" height="70" fill="#c85a32"/><text x="625" y="328" fill="#fff" stroke="none">−</text>
+    <rect x="670" y="285" width="90" height="70" fill="#c85a32"/><text x="715" y="328" fill="#fff" stroke="none">−</text>
+    <rect x="760" y="285" width="90" height="70" fill="#c85a32"/><text x="805" y="328" fill="#fff" stroke="none">−</text>
+    <rect x="850" y="285" width="90" height="70" fill="#c85a32"/><text x="895" y="328" fill="#fff" stroke="none">−−</text>
+    <rect x="940" y="285" width="50" height="70" fill="#c85a32"/><text x="965" y="328" fill="#fff" stroke="none">−−</text>
+    <!-- Standard y=365 -->
+    <rect x="580" y="365" width="90" height="70" fill="#c85a32"/><text x="625" y="408" fill="#fff" stroke="none">−−</text>
+    <rect x="670" y="365" width="90" height="70" fill="#c85a32"/><text x="715" y="408" fill="#fff" stroke="none">−−</text>
+    <rect x="760" y="365" width="90" height="70" fill="#c85a32"/><text x="805" y="408" fill="#fff" stroke="none">−−</text>
+    <rect x="850" y="365" width="90" height="70" fill="#c85a32"/><text x="895" y="408" fill="#fff" stroke="none">−−</text>
+    <rect x="940" y="365" width="50" height="70" fill="#c85a32"/><text x="965" y="408" fill="#fff" stroke="none">−−</text>
+  </g>
+  <g font-size="14" fill="#3a3f47">
+    <rect x="580" y="460" width="20" height="20" fill="#4a6b53"/><text x="608" y="476">+ premium direction</text>
+    <rect x="760" y="460" width="20" height="20" fill="#c85a32"/><text x="788" y="476">− discount direction</text>
+    <text x="580" y="510">◀ leaner, higher yielding      fatter, lower yielding ▶</text>
+    <text x="580" y="540">Amounts vary by buyer and week; shading shows direction only.</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t31-2 d31-2" font-family="Helvetica, Arial, sans-serif">
+<title id="t31-2">How disease arises and how it is classified</title>
+<desc id="d31-2">A tree diagram. At the top, a box reads Disease: any departure from normal structure or function. Above it, a side box reads Predisposing factors (stressors): poor nutrition, weather extremes, crowding, transport, weaning, poor housing; these weaken defenses. The Disease box branches into two boxes. Left, Infectious, caused by a living or transmissible agent and able to spread: viruses, bacteria, fungi, protozoa, parasites such as worms and mites, and prions. Examples: respiratory disease, mastitis, calf scours, avian influenza. Right, Non-infectious, not spread animal to animal: nutritional and metabolic, such as milk fever or white muscle disease; toxic, such as oleander poisoning; mechanical and injury, such as wounds; genetic; and abnormal growths. Along the bottom, a bar lists two more ways to describe any disease: clinical, with visible signs, versus subclinical, with no visible signs; and acute, sudden and short, versus chronic, slow and lasting.</desc>
+<rect width="900" height="600" fill="#f4f4f2"/>
+<defs><marker id="ar31" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3a3f47"/></marker></defs>
+<rect x="20" y="20" width="330" height="120" rx="10" fill="#ffffff" stroke="#c85a32" stroke-width="2.5"/>
+<text x="185" y="48" text-anchor="middle" font-size="17" font-weight="bold" fill="#c85a32">Predisposing factors (stressors)</text>
+<text x="185" y="74" text-anchor="middle" font-size="15" fill="#3a3f47">poor nutrition, weather extremes,</text>
+<text x="185" y="96" text-anchor="middle" font-size="15" fill="#3a3f47">crowding, transport, weaning,</text>
+<text x="185" y="118" text-anchor="middle" font-size="15" fill="#3a3f47">poor housing: weaken defenses</text>
+<line x1="352" y1="80" x2="440" y2="80" stroke="#3a3f47" stroke-width="3" marker-end="url(#ar31)"/>
+<rect x="450" y="30" width="420" height="100" rx="10" fill="#1f3a5f"/>
+<text x="660" y="70" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">Disease</text>
+<text x="660" y="100" text-anchor="middle" font-size="15" fill="#ffffff">any departure from normal structure or function</text>
+<path d="M660,132 L660,165 L230,165 L230,195" fill="none" stroke="#3a3f47" stroke-width="3" marker-end="url(#ar31)"/>
+<path d="M660,165 L670,165 L670,195" fill="none" stroke="#3a3f47" stroke-width="3" marker-end="url(#ar31)"/>
+<rect x="20" y="200" width="420" height="270" rx="10" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+<text x="230" y="232" text-anchor="middle" font-size="20" font-weight="bold" fill="#4a6b53">Infectious</text>
+<text x="230" y="256" text-anchor="middle" font-size="14" font-style="italic" fill="#3a3f47">a transmissible agent; can spread</text>
+<g font-size="15" fill="#3a3f47">
+<text x="45" y="288">• Viruses</text><text x="235" y="288">• Bacteria</text>
+<text x="45" y="314">• Fungi</text><text x="235" y="314">• Protozoa</text>
+<text x="45" y="340">• Parasites (worms, mites, ticks)</text>
+<text x="45" y="366">• Prions</text>
+<text x="45" y="404" font-weight="bold" fill="#4a6b53">Examples:</text>
+<text x="45" y="428">respiratory disease, mastitis,</text>
+<text x="45" y="452">calf scours, avian influenza</text>
+</g>
+<rect x="460" y="200" width="420" height="270" rx="10" fill="#ffffff" stroke="#c9a227" stroke-width="3"/>
+<text x="670" y="232" text-anchor="middle" font-size="20" font-weight="bold" fill="#8a6d12">Non-infectious</text>
+<text x="670" y="256" text-anchor="middle" font-size="14" font-style="italic" fill="#3a3f47">does not spread animal to animal</text>
+<g font-size="15" fill="#3a3f47">
+<text x="485" y="288">• Nutritional and metabolic</text>
+<text x="485" y="314">• Toxic (plants, chemicals)</text>
+<text x="485" y="340">• Mechanical and injury</text>
+<text x="485" y="366">• Genetic; abnormal growths</text>
+<text x="485" y="404" font-weight="bold" fill="#8a6d12">Examples:</text>
+<text x="485" y="428">milk fever, white muscle disease,</text>
+<text x="485" y="452">oleander poisoning, wounds</text>
+</g>
+<rect x="20" y="495" width="860" height="85" rx="10" fill="#e9e4d2"/>
+<text x="450" y="525" text-anchor="middle" font-size="17" font-weight="bold" fill="#1f3a5f">Two more ways to describe any disease</text>
+<text x="450" y="555" text-anchor="middle" font-size="15" fill="#3a3f47">clinical (signs you can see) or subclinical (no visible signs) · acute (sudden, short) or chronic (slow, lasting)</text>
+</svg>

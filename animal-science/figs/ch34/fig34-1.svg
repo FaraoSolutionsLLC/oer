@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t34-1 d34-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t34-1">The Five Domains Model of animal welfare</title>
+  <desc id="d34-1">Four boxes across the top: Domain 1 Nutrition, with examples water and feed quality and quantity; Domain 2 Physical environment, with examples shelter, temperature, space; Domain 3 Health, with examples disease, injury, fitness; Domain 4 Behavioral interactions, with examples with the environment, other animals, and humans. Arrows from all four point down to a wide box labeled Domain 5 Mental state. Inside it, a horizontal scale runs from negative experiences on the left, listed as thirst, hunger, pain, fear, boredom, to positive experiences on the right, listed as comfort, vitality, play, engagement. An arrow leads down to a bar labeled overall welfare status: what the animal experiences.</desc>
+  <defs>
+    <marker id="ar34" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3a3f47"/>
+    </marker>
+    <linearGradient id="scale34" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#c85a32"/>
+      <stop offset="0.5" stop-color="#f4f4f2"/>
+      <stop offset="1" stop-color="#4a6b53"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="900" height="600" fill="#f4f4f2"/>
+  <text x="450" y="34" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Physical and functional domains</text>
+  <!-- Four domain boxes -->
+  <g font-size="15" fill="#3a3f47" text-anchor="middle">
+    <rect x="20" y="50" width="200" height="130" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+    <text x="120" y="78" font-size="16" fill="#1f3a5f" font-weight="bold">1. Nutrition</text>
+    <text x="120" y="110">Water</text>
+    <text x="120" y="132">Feed quality</text>
+    <text x="120" y="154">and quantity</text>
+    <rect x="240" y="50" width="200" height="130" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+    <text x="340" y="78" font-size="16" fill="#1f3a5f" font-weight="bold">2. Physical</text>
+    <text x="340" y="98" font-size="16" fill="#1f3a5f" font-weight="bold">environment</text>
+    <text x="340" y="126">Shelter, temperature,</text>
+    <text x="340" y="148">space, footing</text>
+    <rect x="460" y="50" width="200" height="130" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+    <text x="560" y="78" font-size="16" fill="#1f3a5f" font-weight="bold">3. Health</text>
+    <text x="560" y="110">Disease, injury,</text>
+    <text x="560" y="132">fitness</text>
+    <rect x="680" y="50" width="200" height="130" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+    <text x="780" y="78" font-size="16" fill="#1f3a5f" font-weight="bold">4. Behavioral</text>
+    <text x="780" y="98" font-size="16" fill="#1f3a5f" font-weight="bold">interactions</text>
+    <text x="780" y="126">With environment,</text>
+    <text x="780" y="148">other animals, humans</text>
+  </g>
+  <!-- Arrows -->
+  <path d="M120 180 L300 262" stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#ar34)"/>
+  <path d="M340 180 L400 262" stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#ar34)"/>
+  <path d="M560 180 L500 262" stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#ar34)"/>
+  <path d="M780 180 L600 262" stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#ar34)"/>
+  <!-- Mental state box -->
+  <rect x="60" y="268" width="780" height="190" rx="10" fill="#1f3a5f"/>
+  <text x="450" y="302" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">5. Mental state (what the animal experiences)</text>
+  <rect x="100" y="322" width="700" height="28" rx="6" fill="url(#scale34)" stroke="#ffffff" stroke-width="2"/>
+  <text x="110" y="342" font-size="15" fill="#ffffff" font-weight="bold">Negative</text>
+  <text x="790" y="342" font-size="15" fill="#ffffff" text-anchor="end" font-weight="bold">Positive</text>
+  <text x="110" y="384" font-size="15" fill="#ffffff">Thirst, hunger, pain,</text>
+  <text x="110" y="408" font-size="15" fill="#ffffff">fear, frustration, boredom</text>
+  <text x="790" y="384" font-size="15" fill="#ffffff" text-anchor="end">Comfort, vitality, play,</text>
+  <text x="790" y="408" font-size="15" fill="#ffffff" text-anchor="end">engagement with goals</text>
+  <text x="450" y="440" font-size="14" fill="#c9a227" text-anchor="middle">Good welfare = fewer negative and more positive experiences</text>
+  <!-- Arrow to welfare status -->
+  <path d="M450 458 L450 500" stroke="#3a3f47" stroke-width="3" fill="none" marker-end="url(#ar34)"/>
+  <rect x="200" y="506" width="500" height="64" rx="8" fill="#c9a227"/>
+  <text x="450" y="545" font-size="19" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Overall welfare status</text>
+</svg>

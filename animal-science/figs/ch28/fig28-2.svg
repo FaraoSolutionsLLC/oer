@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="t28-2 d28-2" font-family="Helvetica, Arial, sans-serif">
+  <title id="t28-2">Worked Pearson square: a 16 percent crude protein lamb grower mix from corn and soybean meal</title>
+  <desc id="d28-2">A square with the target, 16 percent crude protein, written in the center. At the upper left corner is cracked corn at 9 percent crude protein; at the lower left corner is soybean meal at 46 percent. Diagonal lines run through the center. Subtracting across each diagonal and ignoring the sign gives the parts of each ingredient, read straight across to the right: upper right, 46 minus 16 equals 30 parts corn; lower right, 16 minus 9 equals 7 parts soybean meal. Total parts are 37. Corn is 30 divided by 37, or 81.1 percent of the mix, and soybean meal is 7 divided by 37, or 18.9 percent. A check line shows 0.811 times 9 plus 0.189 times 46 equals about 16.0 percent.</desc>
+  <rect x="0" y="0" width="900" height="520" fill="#f4f4f2"/>
+  <text x="450" y="32" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Pearson square: 16% CP from corn (9%) and soybean meal (46%)</text>
+  <!-- square -->
+  <rect x="250" y="80" width="300" height="300" fill="#ffffff" stroke="#1f3a5f" stroke-width="4"/>
+  <line x1="250" y1="80" x2="550" y2="380" stroke="#c9a227" stroke-width="4"/>
+  <line x1="250" y1="380" x2="550" y2="80" stroke="#c9a227" stroke-width="4"/>
+  <circle cx="400" cy="230" r="46" fill="#1f3a5f"/>
+  <text x="400" y="228" font-size="24" fill="#ffffff" text-anchor="middle" font-weight="bold">16</text>
+  <text x="400" y="250" font-size="14" fill="#ffffff" text-anchor="middle">target</text>
+  <!-- left corners -->
+  <g text-anchor="end">
+    <text x="235" y="80" font-size="20" fill="#1f3a5f" font-weight="bold">Corn 9</text>
+    <text x="235" y="104" font-size="14" fill="#3a3f47">% CP</text>
+    <text x="235" y="380" font-size="20" fill="#1f3a5f" font-weight="bold">SBM 46</text>
+    <text x="235" y="404" font-size="14" fill="#3a3f47">% CP</text>
+  </g>
+  <!-- right corners -->
+  <g>
+    <text x="565" y="80" font-size="20" fill="#4a6b53" font-weight="bold">30 parts corn</text>
+    <text x="565" y="104" font-size="14" fill="#3a3f47">46 − 16 = 30</text>
+    <text x="565" y="380" font-size="20" fill="#c85a32" font-weight="bold">7 parts SBM</text>
+    <text x="565" y="404" font-size="14" fill="#3a3f47">16 − 9 = 7</text>
+  </g>
+  <text x="565" y="236" font-size="16" fill="#3a3f47">Total = 37 parts</text>
+  <!-- results -->
+  <text x="450" y="446" font-size="17" fill="#1f3a5f" text-anchor="middle">Corn = 30 ÷ 37 = 81.1%  ·  Soybean meal = 7 ÷ 37 = 18.9%</text>
+  <text x="450" y="474" font-size="15" fill="#3a3f47" text-anchor="middle">Check: (0.811 × 9) + (0.189 × 46) = 7.30 + 8.69 = 16.0% CP</text>
+  <text x="450" y="505" font-size="14" fill="#3a3f47" text-anchor="middle">Ingredient values are illustrative lab results. Original figure by Anthony M. Farao, CC BY 4.0.</text>
+</svg>

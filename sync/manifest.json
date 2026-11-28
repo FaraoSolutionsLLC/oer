@@ -2,15 +2,57 @@
   "repo": "FaraoSolutionsLLC/oer",
   "site": "https://faraosolutionsllc.github.io/oer/",
   "books": [
-    {"folder": "ag-011", "title": "Agriculture Sales and Communication", "artifact_slug": "ff12e154-b65a-4fed-b81e-72b8aff16048", "artifact_url": "https://claude.ai/artifact/YVrubbBYV6EsBDKP9t42Xq", "synced_version": "1794693058-8144", "patch_downloads": true},
-    {"folder": "ag-business", "title": "Introduction to Agriculture Business", "artifact_slug": "0abd09c7-44a3-40a8-ab86-ed0c5c2cedaf", "artifact_url": "https://claude.ai/artifact/2KukpCePjkP1Wi9PoBrh3L", "synced_version": "1794674468-7393", "patch_downloads": true},
-    {"folder": "computer-applications", "title": "Computer Applications in Agriculture", "artifact_slug": "15f9b442-df4d-4f80-bc62-6fe4ca425af0", "artifact_url": "https://claude.ai/artifact/3iPcE2FCBkgXe3tnNZ6dAo", "synced_version": "1795498359-8c6b", "patch_downloads": false},
-    {"folder": "plant-science", "title": "Introduction to Plant Science with Laboratory", "artifact_slug": "a90874d2-a87c-49e6-91ec-f2bb7212b4a1", "artifact_url": "https://claude.ai/artifact/MsdW4uVa2uvVSSor1RZRoN", "synced_version": "1795505456-66ab", "patch_downloads": false},
-    {"folder": "plant-science-lab-manual", "title": "Plant Science Laboratory Manual", "artifact_slug": "150841c1-ae02-48ec-bbda-b13053fc6c61", "artifact_url": "https://claude.ai/artifact/3bdpajmsernL6kQ484zPMA", "synced_version": "1795500017-f1bb", "patch_downloads": false},
-    {"folder": "animal-science", "title": "Introduction to Animal Science: A California Perspective", "artifact_slug": "9e15a5a1-befc-47a1-a3c7-6bc8d5b9c6c3", "artifact_url": "https://claude.ai/artifact/LXDVcxBu9fn7M8MoiUJKSS", "synced_version": null, "patch_downloads": true, "note": "index.html is over 4 MB, too big for an unattended copy. Sync by hand from the artifact's ZIP export."}
+    {
+      "folder": "ag-011",
+      "title": "Agriculture Sales and Communication",
+      "artifact_slug": "ff12e154-b65a-4fed-b81e-72b8aff16048",
+      "artifact_url": "https://claude.ai/artifact/YVrubbBYV6EsBDKP9t42Xq",
+      "patch_downloads": true
+    },
+    {
+      "folder": "ag-business",
+      "title": "Introduction to Agriculture Business",
+      "artifact_slug": "0abd09c7-44a3-40a8-ab86-ed0c5c2cedaf",
+      "artifact_url": "https://claude.ai/artifact/2KukpCePjkP1Wi9PoBrh3L",
+      "patch_downloads": true
+    },
+    {
+      "folder": "computer-applications",
+      "title": "Computer Applications in Agriculture",
+      "artifact_slug": "15f9b442-df4d-4f80-bc62-6fe4ca425af0",
+      "artifact_url": "https://claude.ai/artifact/3iPcE2FCBkgXe3tnNZ6dAo",
+      "patch_downloads": false
+    },
+    {
+      "folder": "plant-science",
+      "title": "Introduction to Plant Science with Laboratory",
+      "artifact_slug": "a90874d2-a87c-49e6-91ec-f2bb7212b4a1",
+      "artifact_url": "https://claude.ai/artifact/MsdW4uVa2uvVSSor1RZRoN",
+      "patch_downloads": false
+    },
+    {
+      "folder": "plant-science-lab-manual",
+      "title": "Plant Science Laboratory Manual",
+      "artifact_slug": "150841c1-ae02-48ec-bbda-b13053fc6c61",
+      "artifact_url": "https://claude.ai/artifact/3bdpajmsernL6kQ484zPMA",
+      "patch_downloads": false
+    },
+    {
+      "folder": "animal-science",
+      "title": "Introduction to Animal Science: A California Perspective",
+      "artifact_slug": "9e15a5a1-befc-47a1-a3c7-6bc8d5b9c6c3",
+      "artifact_url": "https://claude.ai/artifact/LXDVcxBu9fn7M8MoiUJKSS",
+      "patch_downloads": true,
+      "note": "Keep each file under 4 MB: images go in figs/, never inside index.html. The PDF (17 MB) and Word packs (10 MB each) sync by hand only when they change."
+    }
   ],
   "excluded": [
-    {"title": "Instructor Guide: Introduction to Agriculture Business", "artifact_url": "https://claude.ai/artifact/RHDqRNAt7HyfeJY8okXMLa", "reason": "Instructor material with answer keys; not for the public site."}
+    {
+      "title": "Instructor Guide: Introduction to Agriculture Business",
+      "artifact_url": "https://claude.ai/artifact/RHDqRNAt7HyfeJY8okXMLa",
+      "reason": "Instructor material with answer keys; not for the public site."
+    }
   ],
-  "last_sync": "2026-11-28"
+  "last_sync": "2026-11-28",
+  "state_file": "sync/state.json"
 }

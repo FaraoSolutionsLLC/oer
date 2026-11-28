@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-labelledby="t30-2 d30-2" font-family="Helvetica, Arial, sans-serif">
+<title id="t30-2">Top view of a round crowd pen and curved single-file race</title>
+<desc id="d30-2">A plan view of a cattle handling system. On the left, two holding pens open through a gate into a round crowd pen with a radius of about 12 feet. A crowd gate pivots from the center of the round pen and sweeps cattle toward the exit on the right side of the pen. From there a single-file race runs straight and level for a short distance, so an animal in the crowd pen can see two to three body lengths up the race. The race then curves through a quarter circle, turning upward. Thick lines show solid sides on the crowd pen and along the whole race. A catwalk runs along the inside of the curve so a handler can work the point of balance from outside the race. At the end of the race is a squeeze chute. Beyond it, an exit leads to a loading ramp with solid sides, stair steps, a slope of 20 degrees or less, and a level landing at the truck end.</desc>
+<rect width="900" height="640" fill="#f4f4f2"/>
+<defs><marker id="ar30" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a6b53"/></marker></defs>
+<!-- holding pens -->
+<g stroke="#3a3f47" stroke-width="2" fill="#ffffff">
+<rect x="10" y="300" width="110" height="90"/>
+<rect x="10" y="390" width="110" height="90"/>
+</g>
+<g font-size="15" fill="#3a3f47" text-anchor="middle">
+<text x="65" y="340">Holding</text><text x="65" y="360">pen</text>
+<text x="65" y="430">Holding</text><text x="65" y="450">pen</text>
+</g>
+<!-- crowd pen center 260,390 r120 ; entry gap at left (~170-190deg), exit gap at right (~353-7deg) -->
+<circle cx="260" cy="390" r="120" fill="#e9e4d2"/>
+<path d="M141.8,369.2 A120 120 0 0 1 379.1,375.4" fill="none" stroke="#1f3a5f" stroke-width="8"/>
+<path d="M379.1,404.6 A120 120 0 0 1 141.8,410.8" fill="none" stroke="#1f3a5f" stroke-width="8"/>
+<line x1="120" y1="390" x2="141" y2="390" stroke="#3a3f47" stroke-width="2"/>
+<!-- crowd gate -->
+<line x1="260" y1="390" x2="175" y2="305" stroke="#c85a32" stroke-width="5"/>
+<circle cx="260" cy="390" r="6" fill="#c85a32"/>
+<path d="M190,290 A135 135 0 0 1 300,262" fill="none" stroke="#c85a32" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ar30)"/>
+<text x="260" y="430" text-anchor="middle" font-size="15" fill="#1f3a5f">Round crowd pen,</text>
+<text x="260" y="450" text-anchor="middle" font-size="15" fill="#1f3a5f">radius about 12 ft</text>
+<text x="200" y="250" text-anchor="middle" font-size="14" fill="#c85a32">crowd gate pivots from center</text>
+<!-- straight race y375-405 x380-480 -->
+<rect x="379" y="375" width="101" height="30" fill="#e9e4d2"/>
+<line x1="379" y1="375" x2="480" y2="375" stroke="#1f3a5f" stroke-width="8"/>
+<line x1="379" y1="405" x2="480" y2="405" stroke="#1f3a5f" stroke-width="8"/>
+<!-- curve center 480,245 outer r160 inner r130 from bottom to right -->
+<path d="M480,405 A160 160 0 0 0 640,245 L610,245 A130 130 0 0 1 480,375 Z" fill="#e9e4d2"/>
+<path d="M480,405 A160 160 0 0 0 640,245" fill="none" stroke="#1f3a5f" stroke-width="8"/>
+<path d="M480,375 A130 130 0 0 0 610,245" fill="none" stroke="#1f3a5f" stroke-width="8"/>
+<!-- catwalk inside curve r95-115 -->
+<path d="M480,360 A115 115 0 0 0 595,245 L575,245 A95 95 0 0 1 480,340 Z" fill="#c9a227" opacity="0.7"/>
+<text x="470" y="290" text-anchor="middle" font-size="14" fill="#3a3f47">catwalk on the</text>
+<text x="470" y="308" text-anchor="middle" font-size="14" fill="#3a3f47">inside of the curve</text>
+<!-- squeeze chute x610-640 y175-245 -->
+<rect x="610" y="175" width="30" height="70" fill="#3a3f47"/>
+<text x="600" y="205" text-anchor="end" font-size="15" fill="#3a3f47">Squeeze</text>
+<text x="600" y="223" text-anchor="end" font-size="15" fill="#3a3f47">chute</text>
+<!-- exit and ramp -->
+<rect x="610" y="145" width="30" height="30" fill="#e9e4d2" stroke="#3a3f47" stroke-width="2"/>
+<rect x="640" y="145" width="230" height="30" fill="#e9e4d2"/>
+<line x1="640" y1="145" x2="870" y2="145" stroke="#1f3a5f" stroke-width="8"/>
+<line x1="640" y1="175" x2="870" y2="175" stroke="#1f3a5f" stroke-width="8"/>
+<g stroke="#3a3f47" stroke-width="1.5">
+<line x1="690" y1="145" x2="690" y2="175"/><line x1="710" y1="145" x2="710" y2="175"/><line x1="730" y1="145" x2="730" y2="175"/><line x1="750" y1="145" x2="750" y2="175"/><line x1="770" y1="145" x2="770" y2="175"/><line x1="790" y1="145" x2="790" y2="175"/><line x1="810" y1="145" x2="810" y2="175"/>
+</g>
+<text x="755" y="205" text-anchor="middle" font-size="15" fill="#1f3a5f">Loading ramp: solid sides,</text>
+<text x="755" y="225" text-anchor="middle" font-size="15" fill="#1f3a5f">stair steps, slope 20 degrees</text>
+<text x="755" y="245" text-anchor="middle" font-size="15" fill="#1f3a5f">or less, level landing at truck</text>
+<!-- labels -->
+<text x="398" y="440" font-size="15" fill="#1f3a5f">Straight, level start: the animal</text>
+<text x="398" y="460" font-size="15" fill="#1f3a5f">sees 2 to 3 body lengths ahead</text>
+<text x="670" y="360" font-size="15" fill="#1f3a5f">Curved single-file race:</text>
+<text x="670" y="380" font-size="15" fill="#1f3a5f">people and the chute stay</text>
+<text x="670" y="400" font-size="15" fill="#1f3a5f">out of sight until the</text>
+<text x="670" y="420" font-size="15" fill="#1f3a5f">animal is committed</text>
+<!-- flow arrows -->
+<path d="M390,390 L470,390" stroke="#4a6b53" stroke-width="3" marker-end="url(#ar30)"/>
+<path d="M530,385 A145 145 0 0 0 622,285" fill="none" stroke="#4a6b53" stroke-width="3" marker-end="url(#ar30)"/>
+<path d="M660,160 L850,160" stroke="#4a6b53" stroke-width="3" marker-end="url(#ar30)"/>
+<!-- legend -->
+<rect x="10" y="30" width="330" height="110" rx="8" fill="#ffffff" stroke="#3a3f47" stroke-width="1.5"/>
+<line x1="30" y1="60" x2="80" y2="60" stroke="#1f3a5f" stroke-width="8"/>
+<text x="92" y="65" font-size="15" fill="#3a3f47">Solid side (blocks the view)</text>
+<line x1="30" y1="90" x2="80" y2="90" stroke="#c85a32" stroke-width="5"/>
+<text x="92" y="95" font-size="15" fill="#3a3f47">Crowd gate</text>
+<line x1="30" y1="120" x2="80" y2="120" stroke="#4a6b53" stroke-width="3" marker-end="url(#ar30)"/>
+<text x="92" y="125" font-size="15" fill="#3a3f47">Direction of cattle flow</text>
+<text x="450" y="610" text-anchor="middle" font-size="14" fill="#3a3f47">Not to scale. Dimensions from Grandin (1990, 1998a, 2013).</text>
+</svg>

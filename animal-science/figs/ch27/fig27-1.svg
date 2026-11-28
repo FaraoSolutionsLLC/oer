@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 670" role="img" aria-labelledby="t27-1 d27-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t27-1">Four digestive designs compared: pig, chicken, horse, and cow</title>
+  <desc id="d27-1">Four schematic tracts drawn as rows of labeled boxes, read left to right from mouth to exit. Pig, a simple monogastric: mouth, esophagus, one-compartment stomach, long small intestine, small cecum, colon, anus; little fermentation. Chicken, avian: beak, esophagus and crop, proventriculus, gizzard, small intestine, paired ceca, short large intestine, cloaca; minor fermentation in the ceca. Horse, hindgut fermenter: mouth, esophagus, small stomach, small intestine, then a very large cecum and large colon marked as the main fermentation site, after the small intestine. Cow, ruminant: mouth, esophagus, reticulum and rumen marked as the main fermentation site before the small intestine, then omasum, abomasum or true stomach, small intestine, cecum, colon, anus. A legend shows that hatched sage boxes mark major microbial fermentation and gold boxes mark the acid-and-enzyme stomach.</desc>
+  <defs>
+    <pattern id="ferm" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#4a6b53"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-width="3"/>
+    </pattern>
+    <marker id="ar" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto">
+      <path d="M0 0 L16 8 L0 16 z" fill="#3a3f47"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="670" fill="#f4f4f2"/>
+  <text x="480" y="32" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Where does fermentation happen? Four designs, mouth to exit</text>
+
+  <!-- Row label style: species at left -->
+  <g font-size="16" fill="#1f3a5f" font-weight="bold">
+    <text x="16" y="100">Pig</text>
+    <text x="16" y="230">Chicken</text>
+    <text x="16" y="360">Horse</text>
+    <text x="16" y="520">Cow</text>
+  </g>
+  <g font-size="14" fill="#3a3f47">
+    <text x="16" y="120">simple</text><text x="16" y="137">monogastric</text>
+    <text x="16" y="250">avian</text>
+    <text x="16" y="380">hindgut</text><text x="16" y="397">fermenter</text>
+    <text x="16" y="540">ruminant</text>
+  </g>
+
+  <!-- PIG row y=80 -->
+  <g font-size="14" text-anchor="middle" fill="#1f3a5f">
+    <rect x="120" y="75" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="155" y="105">Mouth</text>
+    <rect x="200" y="75" width="90" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="245" y="105">Esophagus</text>
+    <rect x="300" y="75" width="90" height="50" fill="#c9a227" stroke="#3a3f47" stroke-width="2"/><text x="345" y="105">Stomach</text>
+    <rect x="400" y="75" width="240" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="520" y="105">Small intestine (long)</text>
+    <rect x="650" y="85" width="60" height="30" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="680" y="105">Cecum</text>
+    <rect x="720" y="75" width="110" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="775" y="105">Colon</text>
+    <rect x="840" y="75" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="875" y="105">Anus</text>
+  </g>
+  <text x="520" y="150" font-size="14" fill="#3a3f47" text-anchor="middle">Own enzymes do most of the work; little fermentation.</text>
+
+  <!-- CHICKEN row y=210 -->
+  <g font-size="14" text-anchor="middle" fill="#1f3a5f">
+    <rect x="120" y="205" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="155" y="235">Beak</text>
+    <rect x="200" y="205" width="90" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="245" y="227">Esophagus</text><text x="245" y="245">and crop</text>
+    <rect x="300" y="205" width="100" height="50" fill="#c9a227" stroke="#3a3f47" stroke-width="2"/><text x="350" y="235">Proventric.</text>
+    <rect x="410" y="205" width="80" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="3"/><text x="450" y="235">Gizzard</text>
+    <rect x="500" y="205" width="160" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="580" y="235">Small intestine</text>
+    <rect x="670" y="210" width="70" height="40" fill="url(#ferm)" stroke="#3a3f47" stroke-width="2"/>
+    <rect x="672" y="219" width="66" height="22" fill="#ffffff"/><text x="705" y="235">2 ceca</text>
+    <rect x="750" y="205" width="80" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="790" y="227">Large</text><text x="790" y="245">intestine</text>
+    <rect x="840" y="205" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="875" y="235">Cloaca</text>
+  </g>
+  <text x="520" y="280" font-size="14" fill="#3a3f47" text-anchor="middle">No teeth; the gizzard grinds. Minor fermentation in the ceca.</text>
+
+  <!-- HORSE row y=340 -->
+  <g font-size="14" text-anchor="middle" fill="#1f3a5f">
+    <rect x="120" y="335" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="155" y="365">Mouth</text>
+    <rect x="200" y="335" width="90" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="245" y="365">Esophagus</text>
+    <rect x="300" y="345" width="60" height="30" fill="#c9a227" stroke="#3a3f47" stroke-width="2"/><text x="330" y="365">Stom.</text>
+    <rect x="370" y="335" width="200" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="470" y="365">Small intestine</text>
+    <rect x="580" y="320" width="250" height="80" fill="url(#ferm)" stroke="#3a3f47" stroke-width="2"/>
+    <rect x="590" y="342" width="230" height="36" fill="#ffffff"/><text x="705" y="365" font-weight="bold">Cecum + large colon</text>
+    <rect x="840" y="335" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="875" y="365">Anus</text>
+  </g>
+  <text x="520" y="425" font-size="14" fill="#3a3f47" text-anchor="middle">Fermentation comes AFTER the small intestine, so microbial protein is poorly absorbed.</text>
+
+  <g transform="translate(0,30)">
+  <!-- COW row y=470 -->
+  <g font-size="14" text-anchor="middle" fill="#1f3a5f">
+    <rect x="120" y="465" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="155" y="495">Mouth</text>
+    <rect x="200" y="465" width="90" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="245" y="495">Esophagus</text>
+    <rect x="300" y="450" width="190" height="80" fill="url(#ferm)" stroke="#3a3f47" stroke-width="2"/>
+    <rect x="308" y="470" width="174" height="40" fill="#ffffff"/><text x="395" y="487" font-weight="bold">Reticulum</text><text x="395" y="504" font-weight="bold">+ rumen</text>
+    <rect x="500" y="465" width="70" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="535" y="495">Omasum</text>
+    <rect x="580" y="465" width="85" height="50" fill="#c9a227" stroke="#3a3f47" stroke-width="2"/><text x="622" y="495">Abomasum</text>
+    <rect x="675" y="465" width="110" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="730" y="487">Small</text><text x="730" y="505">intestine</text>
+    <rect x="795" y="465" width="50" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="820" y="487">Cecum</text><text x="820" y="505">colon</text>
+    <rect x="855" y="465" width="55" height="50" fill="#ffffff" stroke="#3a3f47" stroke-width="2"/><text x="882" y="495">Anus</text>
+  </g>
+  <path d="M395 450 C 360 425, 220 425, 160 462" stroke="#3a3f47" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+  <text x="270" y="414" font-size="14" fill="#3a3f47" text-anchor="middle">cud (rumination)</text>
+  <text x="520" y="555" font-size="14" fill="#3a3f47" text-anchor="middle">Fermentation comes BEFORE the small intestine, so microbes are digested as protein.</text>
+
+  <!-- legend -->
+  <rect x="120" y="582" width="40" height="24" fill="url(#ferm)" stroke="#3a3f47" stroke-width="2"/>
+  <text x="170" y="600" font-size="14" fill="#3a3f47">Major microbial fermentation</text>
+  <rect x="420" y="582" width="40" height="24" fill="#c9a227" stroke="#3a3f47" stroke-width="2"/>
+  <text x="470" y="600" font-size="14" fill="#3a3f47">Acid-and-enzyme (true) stomach</text>
+  <text x="480" y="630" font-size="14" fill="#3a3f47" text-anchor="middle">Schematic; box sizes suggest relative emphasis, not measured volume. Original figure by Anthony M. Farao, CC BY 4.0.</text>
+  </g>
+</svg>

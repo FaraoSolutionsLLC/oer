@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="t26-2 d26-2" font-family="Helvetica, Arial, sans-serif">
+  <title id="t26-2">Maintenance first: how production stage stacks on top of maintenance</title>
+  <desc id="d26-2">Four horizontal stacked bars, illustrative and not to scale. Every bar begins with a navy maintenance segment of the same kind. A dry, pregnant beef cow adds a small gestation segment. A growing steer adds a growth segment. A working horse adds a work segment. An early-lactation dairy cow adds a very long lactation segment, and the end of that segment extends past a dashed line labeled intake limit; the part beyond the line is labeled body reserves, meaning the cow is drawing on her own fat to cover the gap.</desc>
+  <rect x="0" y="0" width="900" height="520" fill="#f4f4f2"/>
+  <text x="450" y="34" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Total requirement = maintenance + production</text>
+  <text x="450" y="58" font-size="14" fill="#3a3f47" text-anchor="middle">Illustrative only; bar lengths are not to scale and are not data.</text>
+  <g font-size="16" fill="#3a3f47">
+    <text x="20" y="118">Dry, pregnant</text><text x="20" y="138">beef cow</text>
+    <text x="20" y="208">Growing steer</text>
+    <text x="20" y="288">Working horse</text>
+    <text x="20" y="358">Early-lactation</text><text x="20" y="378">dairy cow</text>
+  </g>
+  <!-- bars -->
+  <g>
+    <rect x="180" y="100" width="260" height="44" fill="#1f3a5f"/>
+    <rect x="440" y="100" width="90" height="44" fill="#4a6b53"/>
+    <rect x="180" y="185" width="260" height="44" fill="#1f3a5f"/>
+    <rect x="440" y="185" width="200" height="44" fill="#c9a227"/>
+    <rect x="180" y="265" width="260" height="44" fill="#1f3a5f"/>
+    <rect x="440" y="265" width="170" height="44" fill="#3a3f47"/>
+    <rect x="180" y="345" width="260" height="44" fill="#1f3a5f"/>
+    <rect x="440" y="345" width="300" height="44" fill="#c85a32"/>
+    <rect x="740" y="345" width="110" height="44" fill="#ffffff" stroke="#c85a32" stroke-width="3" stroke-dasharray="6 4"/>
+  </g>
+  <g font-size="15" text-anchor="middle">
+    <text x="310" y="128" fill="#ffffff">Maintenance</text>
+    <text x="485" y="128" fill="#ffffff">Gestation</text>
+    <text x="310" y="213" fill="#ffffff">Maintenance</text>
+    <text x="540" y="213" fill="#1f3a5f" font-weight="bold">Growth</text>
+    <text x="310" y="293" fill="#ffffff">Maintenance</text>
+    <text x="525" y="293" fill="#ffffff">Work</text>
+    <text x="310" y="373" fill="#ffffff">Maintenance</text>
+    <text x="590" y="373" fill="#ffffff">Lactation</text>
+    <text x="795" y="366" fill="#c85a32" font-weight="bold">Body</text>
+    <text x="795" y="384" fill="#c85a32" font-weight="bold">reserves</text>
+  </g>
+  <line x1="740" y1="330" x2="740" y2="405" stroke="#3a3f47" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="740" y="425" font-size="15" fill="#3a3f47" text-anchor="middle">Intake limit</text>
+  <text x="450" y="465" font-size="15" fill="#3a3f47" text-anchor="middle">Maintenance is paid first. Production gets only what is left over.</text>
+  <text x="450" y="500" font-size="14" fill="#3a3f47" text-anchor="middle">Original figure by Anthony M. Farao, CC BY 4.0.</text>
+</svg>

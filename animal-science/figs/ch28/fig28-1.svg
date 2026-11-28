@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="t28-1 d28-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t28-1">How proximate analysis divides a feed sample into six fractions</title>
+  <desc id="d28-1">A flow diagram. A weighed feed sample is dried in an oven at 105 degrees Celsius; the weight lost is water and what remains is dry matter. Dry matter is burned at 500 to 600 degrees Celsius; what remains is ash, the mineral fraction, and what burned off is organic matter. Organic matter is divided into crude protein, measured as nitrogen times 6.25; ether extract, the fat fraction removed by a solvent; crude fiber, what survives boiling in acid and then alkali; and nitrogen-free extract, which is not measured but calculated by subtracting everything else from 100. A side note shows that the Van Soest detergent method replaces crude fiber with neutral detergent fiber and acid detergent fiber.</desc>
+  <defs>
+    <marker id="a28" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto">
+      <path d="M0 0 L16 8 L0 16 z" fill="#3a3f47"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="540" fill="#f4f4f2"/>
+  <text x="450" y="32" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Proximate analysis: six fractions from one sample</text>
+  <rect x="340" y="50" width="220" height="50" rx="8" fill="#1f3a5f"/>
+  <text x="450" y="81" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">Weighed feed sample</text>
+  <line x1="450" y1="100" x2="450" y2="130" stroke="#3a3f47" stroke-width="3" marker-end="url(#a28)"/>
+  <text x="465" y="122" font-size="14" fill="#3a3f47">oven, 105 °C</text>
+  <!-- level 1 -->
+  <path d="M450 136 H200 V160 M450 136 H640 V160" stroke="#3a3f47" stroke-width="3" fill="none"/>
+  <rect x="90" y="160" width="220" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+  <text x="200" y="185" font-size="17" fill="#1f3a5f" text-anchor="middle" font-weight="bold">1. Water (moisture)</text>
+  <text x="200" y="206" font-size="14" fill="#3a3f47" text-anchor="middle">weight lost on drying</text>
+  <rect x="530" y="160" width="220" height="56" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+  <text x="640" y="185" font-size="17" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Dry matter (DM)</text>
+  <text x="640" y="206" font-size="14" fill="#3a3f47" text-anchor="middle">what is left</text>
+  <line x1="640" y1="216" x2="640" y2="246" stroke="#3a3f47" stroke-width="3" marker-end="url(#a28)"/>
+  <text x="655" y="238" font-size="14" fill="#3a3f47">burn, 500–600 °C</text>
+  <!-- level 2 -->
+  <path d="M640 252 H410 V276 M640 252 H790 V276" stroke="#3a3f47" stroke-width="3" fill="none"/>
+  <rect x="300" y="276" width="220" height="56" rx="8" fill="#4a6b53"/>
+  <text x="410" y="301" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">Organic matter</text>
+  <text x="410" y="322" font-size="14" fill="#ffffff" text-anchor="middle">burned off</text>
+  <rect x="690" y="276" width="200" height="56" rx="8" fill="#c85a32"/>
+  <text x="790" y="301" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">2. Ash</text>
+  <text x="790" y="322" font-size="14" fill="#ffffff" text-anchor="middle">minerals; left behind</text>
+  <!-- level 3 -->
+  <path d="M410 332 H110 V360 M410 332 H320 V360 M410 332 H530 V360 M410 332 H740 V360" stroke="#3a3f47" stroke-width="3" fill="none"/>
+  <g text-anchor="middle">
+    <rect x="15" y="360" width="190" height="80" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="110" y="388" font-size="16" fill="#1f3a5f" font-weight="bold">3. Crude protein</text>
+    <text x="110" y="410" font-size="14" fill="#3a3f47">nitrogen × 6.25</text>
+    <text x="110" y="429" font-size="14" fill="#3a3f47">(protein is ~16% N)</text>
+    <rect x="225" y="360" width="190" height="80" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="320" y="388" font-size="16" fill="#1f3a5f" font-weight="bold">4. Ether extract</text>
+    <text x="320" y="410" font-size="14" fill="#3a3f47">fat, removed by</text>
+    <text x="320" y="429" font-size="14" fill="#3a3f47">a solvent</text>
+    <rect x="435" y="360" width="190" height="80" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="530" y="388" font-size="16" fill="#1f3a5f" font-weight="bold">5. Crude fiber</text>
+    <text x="530" y="410" font-size="14" fill="#3a3f47">survives boiling in</text>
+    <text x="530" y="429" font-size="14" fill="#3a3f47">acid, then alkali</text>
+    <rect x="645" y="360" width="200" height="80" rx="8" fill="#ffffff" stroke="#c9a227" stroke-width="3" stroke-dasharray="8 5"/>
+    <text x="745" y="388" font-size="16" fill="#1f3a5f" font-weight="bold">6. Nitrogen-free extract</text>
+    <text x="745" y="410" font-size="14" fill="#3a3f47">NOT measured: 100 minus</text>
+    <text x="745" y="429" font-size="14" fill="#3a3f47">all the others</text>
+  </g>
+  <text x="450" y="478" font-size="15" fill="#3a3f47" text-anchor="middle">Modern forage labs replace crude fiber with the Van Soest detergent fibers, NDF and ADF (section 28.5).</text>
+  <text x="450" y="520" font-size="14" fill="#3a3f47" text-anchor="middle">Original figure by Anthony M. Farao, CC BY 4.0.</text>
+</svg>

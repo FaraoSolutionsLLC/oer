@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="t26-1 d26-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t26-1">The six classes of nutrients, organized by how a feed sample divides</title>
+  <desc id="d26-1">A tree diagram. A feed sample at the top divides into water and dry matter. Dry matter divides into organic matter and inorganic matter. Organic matter contains four nutrient classes: carbohydrates, lipids, proteins, and vitamins. Inorganic matter contains minerals. Carbohydrates, lipids, and proteins are marked as energy-yielding. Water, vitamins, and minerals supply no usable energy. Water is marked as the most critical nutrient.</desc>
+  <rect x="0" y="0" width="900" height="560" fill="#f4f4f2"/>
+  <!-- Feed sample -->
+  <rect x="350" y="20" width="200" height="56" rx="8" fill="#1f3a5f"/>
+  <text x="450" y="55" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">A feed sample</text>
+  <!-- connectors level 1 -->
+  <path d="M450 76 V100 H180 V124 M450 100 H640 V124" stroke="#3a3f47" stroke-width="3" fill="none"/>
+  <!-- Water -->
+  <rect x="60" y="124" width="240" height="70" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+  <text x="180" y="154" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">1. Water</text>
+  <text x="180" y="180" font-size="15" fill="#3a3f47" text-anchor="middle">Most critical nutrient</text>
+  <!-- Dry matter -->
+  <rect x="520" y="124" width="240" height="70" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+  <text x="640" y="154" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Dry matter</text>
+  <text x="640" y="180" font-size="15" fill="#3a3f47" text-anchor="middle">everything but the water</text>
+  <!-- connectors level 2 -->
+  <path d="M640 194 V214 H440 V238 M640 214 H790 V238" stroke="#3a3f47" stroke-width="3" fill="none"/>
+  <!-- Organic -->
+  <rect x="300" y="238" width="280" height="56" rx="8" fill="#4a6b53"/>
+  <text x="440" y="263" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">Organic matter</text>
+  <text x="440" y="284" font-size="14" fill="#ffffff" text-anchor="middle">contains carbon; burns away</text>
+  <!-- Inorganic -->
+  <rect x="680" y="238" width="200" height="56" rx="8" fill="#c85a32"/>
+  <text x="780" y="263" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">Inorganic matter</text>
+  <text x="780" y="284" font-size="14" fill="#ffffff" text-anchor="middle">left as ash</text>
+  <!-- connectors level 3 -->
+  <path d="M440 294 V316 H95 V340 M440 316 H275 V340 M440 316 H455 V340 M440 316 H625 V340 M780 294 V340" stroke="#3a3f47" stroke-width="3" fill="none"/>
+  <!-- four organic classes -->
+  <g font-size="17" text-anchor="middle">
+    <rect x="20" y="340" width="150" height="70" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="95" y="370" fill="#1f3a5f" font-weight="bold">2. Carbo-</text>
+    <text x="95" y="392" fill="#1f3a5f" font-weight="bold">hydrates</text>
+    <rect x="200" y="340" width="150" height="70" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="275" y="372" fill="#1f3a5f" font-weight="bold">3. Lipids</text>
+    <text x="275" y="394" fill="#3a3f47" font-size="14">(fats and oils)</text>
+    <rect x="380" y="340" width="150" height="70" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="455" y="372" fill="#1f3a5f" font-weight="bold">4. Proteins</text>
+    <text x="455" y="394" fill="#3a3f47" font-size="14">(amino acids)</text>
+    <rect x="550" y="340" width="150" height="70" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="3"/>
+    <text x="625" y="372" fill="#1f3a5f" font-weight="bold">5. Vitamins</text>
+    <text x="625" y="394" fill="#3a3f47" font-size="14">(fat- or water-soluble)</text>
+    <rect x="710" y="340" width="150" height="70" rx="8" fill="#ffffff" stroke="#c85a32" stroke-width="3"/>
+    <text x="785" y="372" fill="#1f3a5f" font-weight="bold">6. Minerals</text>
+    <text x="785" y="394" fill="#3a3f47" font-size="14">(macro and micro)</text>
+  </g>
+  <!-- energy bracket -->
+  <path d="M20 430 H530" stroke="#c9a227" stroke-width="6"/>
+  <text x="275" y="458" font-size="16" fill="#3a3f47" text-anchor="middle" font-weight="bold">Energy-yielding: carbohydrates, lipids, proteins</text>
+  <path d="M550 430 H860" stroke="#3a3f47" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="705" y="458" font-size="16" fill="#3a3f47" text-anchor="middle">No usable energy (with water)</text>
+  <text x="450" y="510" font-size="15" fill="#3a3f47" text-anchor="middle">Lipids supply about 2.25 times the energy of carbohydrates or protein, pound for pound.</text>
+  <text x="450" y="536" font-size="14" fill="#3a3f47" text-anchor="middle">Original figure by Anthony M. Farao, CC BY 4.0.</text>
+</svg>

@@ -1,23 +1,36 @@
 # How the GitHub sync works
 
 The claude.ai artifacts are the master copies of the books. This repository is the public mirror on GitHub Pages.
-`manifest.json` lists each book's artifact and the artifact version last copied here (`synced_version`).
+
+- `sync/manifest.json`: which artifact feeds which book folder, and which items never go public.
+- `sync/state.json`: for each book, the artifact version and the sha256 of every artifact file last copied here.
+- `sync/plan.py`: compares an artifact's current file list with `state.json` and says exactly what to copy.
+- `sync/patch_downloads.py`: makes a book's PDF/Word buttons work outside Claude. Run it after copying any `index.html`.
+
+Every book syncs the same way, file by file. Only files whose fingerprint changed are copied.
 
 ## Sync procedure (for Claude)
 
-1. Read `sync/manifest.json`.
-2. For each book, get the artifact's current version (Artifact tool: get_artifact with `artifact_slug`).
-   If it equals `synced_version`, skip the book.
-3. For a changed book, list its files (list_files) and copy every file into `<folder>/`, keeping each file's path.
-   Copy with read_file `paths` in batches of at most 4 MB per call, then check each copy's sha256 against list_files.
-   Remove files from `<folder>/` that the artifact no longer has.
-   If any single file is over 4 MB, do not copy that book: report it as needing a manual sync.
-4. If `patch_downloads` is true, run `python3 sync/patch_downloads.py <folder>/index.html`.
-5. Set that book's `synced_version` to the new version and `last_sync` to today's date.
-6. Commit with a message naming the books updated, and push to `main`. GitHub Pages republishes in about a minute.
-7. Never publish the excluded items. Never change files outside the book folders, `sync/`, `index.html` and `README.md`.
+For each book in `manifest.json`:
 
-## Manual sync for a large book (Animal Science)
+1. get_artifact on `artifact_slug`. If its version equals `state.json[folder].version`, skip the book.
+2. list_files on the artifact and save the result as JSON to a scratch file (keep `version` and `files`).
+3. `python3 sync/plan.py <folder> <that file>`. It returns `copy_batches`, `delete` and `manual`.
+4. For each batch in `copy_batches`, call read_file with `paths` set to that batch (each batch is under 4 MB),
+   copy each saved file to `<folder>/<path>`, and check its sha256 against the list. Delete each path in `delete`.
+5. If `index.html` was copied, run `python3 sync/patch_downloads.py <folder>/index.html`.
+6. If `manual` is empty, run `python3 sync/plan.py <folder> <that file> --record`.
+   If `manual` is not empty, do not record: report those files as needing a hand sync (below).
+7. Commit the changed books and push to `main`. GitHub Pages republishes in about a minute.
 
-Open the artifact, choose Share > Export > ZIP, then give Claude the ZIP. Claude unzips it into the book's folder,
-runs the patch script, updates `manifest.json`, and pushes.
+Never publish the manifest's `excluded` items. Never change files outside the book folders, `sync/`, `index.html` and `README.md`.
+
+## Hand sync (only when a file over 4 MB changed)
+
+This happens when a book's PDF or Word download is regenerated. Open the artifact, choose Share > Export > ZIP,
+and give Claude the ZIP. Claude copies the changed files from it, runs the patch script, records the state, and pushes.
+
+## Keep books sync-friendly
+
+Every file in a book artifact should stay under 4 MB. Put images in the artifact's `figs/` (or `img/`) folder
+and reference them by path, not as data: URIs inside `index.html`.

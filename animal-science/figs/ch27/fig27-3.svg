@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="t27-3 d27-3" font-family="Helvetica, Arial, sans-serif">
+  <title id="t27-3">What rumen fermentation does with feed</title>
+  <desc id="d27-3">A flow diagram. On the left, feed entering the rumen: fiber (cellulose and hemicellulose), starch and sugars, protein, and non-protein nitrogen such as urea. In the center, a large box labeled rumen microbes: bacteria, protozoa, and fungi. Four arrows leave the microbes. First, volatile fatty acids, named acetate, propionate, and butyrate, are absorbed through the rumen wall and supply about 70 percent of the animal's energy. Second, microbial protein flows on to the abomasum and small intestine, where it is digested as high-quality protein. Third, gases, carbon dioxide and methane, leave by eructation, or belching. Fourth, ammonia that the microbes cannot use is absorbed, turned into urea by the liver, and largely excreted, which wastes nitrogen. Microbes also make B vitamins and vitamin K.</desc>
+  <defs>
+    <marker id="a3" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto">
+      <path d="M0 0 L16 8 L0 16 z" fill="#3a3f47"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="560" fill="#f4f4f2"/>
+  <text x="450" y="34" font-size="20" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Inside the rumen: feed in, four products out</text>
+  <!-- feed in -->
+  <rect x="20" y="70" width="230" height="300" rx="10" fill="#ffffff" stroke="#1f3a5f" stroke-width="3"/>
+  <text x="135" y="100" font-size="18" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Feed in</text>
+  <g font-size="15" fill="#3a3f47">
+    <text x="40" y="140">Fiber (cellulose,</text><text x="40" y="160">hemicellulose)</text>
+    <text x="40" y="200">Starch and sugars</text>
+    <text x="40" y="240">Protein</text>
+    <text x="40" y="280">Non-protein nitrogen</text><text x="40" y="300">(urea)</text>
+    <text x="40" y="340">Fat (small amounts)</text>
+  </g>
+  <line x1="250" y1="220" x2="318" y2="220" stroke="#3a3f47" stroke-width="4" marker-end="url(#a3)"/>
+  <!-- microbes -->
+  <rect x="325" y="130" width="230" height="180" rx="14" fill="#4a6b53"/>
+  <text x="440" y="190" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">Rumen microbes</text>
+  <text x="440" y="220" font-size="15" fill="#ffffff" text-anchor="middle">bacteria, protozoa, fungi</text>
+  <text x="440" y="250" font-size="15" fill="#ffffff" text-anchor="middle">warm, wet, dark,</text>
+  <text x="440" y="272" font-size="15" fill="#ffffff" text-anchor="middle">no oxygen</text>
+  <!-- outputs -->
+  <g stroke="#3a3f47" stroke-width="4" fill="none">
+    <path d="M555 150 L 618 95" marker-end="url(#a3)"/>
+    <path d="M555 200 L 618 205" marker-end="url(#a3)"/>
+    <path d="M555 260 L 618 315" marker-end="url(#a3)"/>
+    <path d="M500 310 L 560 418" marker-end="url(#a3)"/>
+  </g>
+  <rect x="625" y="50" width="260" height="102" rx="8" fill="#ffffff" stroke="#c9a227" stroke-width="4"/>
+  <text x="755" y="80" font-size="16" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Volatile fatty acids</text>
+  <text x="755" y="102" font-size="14" fill="#3a3f47" text-anchor="middle">acetate, propionate, butyrate</text>
+  <text x="755" y="124" font-size="14" fill="#3a3f47" text-anchor="middle">absorbed through rumen wall:</text>
+  <text x="755" y="142" font-size="14" fill="#3a3f47" text-anchor="middle">about 70% of the animal's energy</text>
+  <rect x="625" y="165" width="260" height="85" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="4"/>
+  <text x="755" y="192" font-size="16" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Microbial protein</text>
+  <text x="755" y="214" font-size="14" fill="#3a3f47" text-anchor="middle">washes on to the abomasum and</text>
+  <text x="755" y="234" font-size="14" fill="#3a3f47" text-anchor="middle">small intestine; digested as food</text>
+  <rect x="625" y="275" width="260" height="85" rx="8" fill="#ffffff" stroke="#3a3f47" stroke-width="4" stroke-dasharray="10 5"/>
+  <text x="755" y="302" font-size="16" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Gases</text>
+  <text x="755" y="324" font-size="14" fill="#3a3f47" text-anchor="middle">carbon dioxide and methane,</text>
+  <text x="755" y="344" font-size="14" fill="#3a3f47" text-anchor="middle">removed by eructation (belching)</text>
+  <rect x="440" y="425" width="300" height="85" rx="8" fill="#ffffff" stroke="#c85a32" stroke-width="4"/>
+  <text x="590" y="452" font-size="16" fill="#1f3a5f" text-anchor="middle" font-weight="bold">Excess ammonia</text>
+  <text x="590" y="474" font-size="14" fill="#3a3f47" text-anchor="middle">absorbed, made into urea by the</text>
+  <text x="590" y="494" font-size="14" fill="#3a3f47" text-anchor="middle">liver, mostly excreted (wasted N)</text>
+  <text x="200" y="430" font-size="15" fill="#3a3f47" text-anchor="middle">Microbes also make</text>
+  <text x="200" y="452" font-size="15" fill="#3a3f47" text-anchor="middle">B vitamins and vitamin K.</text>
+  <text x="450" y="545" font-size="14" fill="#3a3f47" text-anchor="middle">Energy share from Bergman (1990). Original figure by Anthony M. Farao, CC BY 4.0.</text>
+</svg>

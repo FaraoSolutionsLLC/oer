@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="t35-1 d35-1" font-family="Helvetica, Arial, sans-serif">
+  <title id="t35-1">The farm-to-fork food safety chain for meat and poultry</title>
+  <desc id="d35-1">Five linked boxes from left to right: Farm, Slaughter, Processing, Distribution and retail, and Consumer kitchen, joined by chain-link connectors. Under each box are its main controls. Farm: biosecurity, herd health, treatment records, withdrawal times. Slaughter: ante-mortem and post-mortem inspection, humane handling, carcass interventions. Processing: HACCP plan, sanitation procedures, pathogen and residue testing. Distribution and retail: cold chain, accurate labels, recalls. Consumer kitchen: clean, separate, cook, chill. A navy bar beneath all five boxes reads federal and state oversight: FSIS, FDA, and state agencies.</desc>
+  <rect x="0" y="0" width="960" height="520" fill="#f4f4f2"/>
+  <g font-size="15" fill="#3a3f47">
+    <!-- Box headers -->
+    <rect x="20" y="40" width="168" height="64" rx="8" fill="#4a6b53"/>
+    <text x="104" y="79" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">1. Farm</text>
+    <rect x="208" y="40" width="168" height="64" rx="8" fill="#1f3a5f"/>
+    <text x="292" y="79" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">2. Slaughter</text>
+    <rect x="396" y="40" width="168" height="64" rx="8" fill="#1f3a5f"/>
+    <text x="480" y="79" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">3. Processing</text>
+    <rect x="584" y="40" width="168" height="64" rx="8" fill="#1f3a5f"/>
+    <text x="668" y="70" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">4. Distribution</text>
+    <text x="668" y="92" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">and retail</text>
+    <rect x="772" y="40" width="168" height="64" rx="8" fill="#c85a32"/>
+    <text x="856" y="70" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">5. Consumer</text>
+    <text x="856" y="92" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">kitchen</text>
+    <!-- chain links -->
+    <g fill="none" stroke="#c9a227" stroke-width="5">
+      <ellipse cx="198" cy="72" rx="14" ry="8"/>
+      <ellipse cx="386" cy="72" rx="14" ry="8"/>
+      <ellipse cx="574" cy="72" rx="14" ry="8"/>
+      <ellipse cx="762" cy="72" rx="14" ry="8"/>
+    </g>
+    <!-- Control panels -->
+    <rect x="20" y="118" width="168" height="250" rx="8" fill="#ffffff" stroke="#4a6b53" stroke-width="2"/>
+    <text x="32" y="150">Biosecurity</text>
+    <text x="32" y="178">Herd health</text>
+    <text x="32" y="206">Treatment</text>
+    <text x="32" y="226">records</text>
+    <text x="32" y="254">Withdrawal</text>
+    <text x="32" y="274">times</text>
+    <rect x="208" y="118" width="168" height="250" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="220" y="150">Ante-mortem</text>
+    <text x="220" y="170">inspection</text>
+    <text x="220" y="198">Post-mortem</text>
+    <text x="220" y="218">inspection</text>
+    <text x="220" y="246">Humane handling</text>
+    <text x="220" y="274">Carcass</text>
+    <text x="220" y="294">interventions</text>
+    <rect x="396" y="118" width="168" height="250" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="408" y="150">HACCP plan</text>
+    <text x="408" y="178">Sanitation</text>
+    <text x="408" y="198">procedures</text>
+    <text x="408" y="226">Pathogen</text>
+    <text x="408" y="246">testing</text>
+    <text x="408" y="274">Residue</text>
+    <text x="408" y="294">testing</text>
+    <rect x="584" y="118" width="168" height="250" rx="8" fill="#ffffff" stroke="#1f3a5f" stroke-width="2"/>
+    <text x="596" y="150">Cold chain</text>
+    <text x="596" y="178">Accurate labels</text>
+    <text x="596" y="206">Traceability</text>
+    <text x="596" y="234">Recalls</text>
+    <rect x="772" y="118" width="168" height="250" rx="8" fill="#ffffff" stroke="#c85a32" stroke-width="2"/>
+    <text x="784" y="150">Clean</text>
+    <text x="784" y="178">Separate</text>
+    <text x="784" y="206">Cook to safe</text>
+    <text x="784" y="226">temperature</text>
+    <text x="784" y="254">Chill</text>
+  </g>
+  <!-- Oversight bar -->
+  <rect x="20" y="392" width="920" height="64" rx="8" fill="#1f3a5f"/>
+  <text x="480" y="431" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold">Federal and state oversight: FSIS, FDA, and state agencies</text>
+  <text x="480" y="492" font-size="15" fill="#3a3f47" text-anchor="middle">A pathogen or residue stopped at any link never reaches the next one.</text>
+</svg>
