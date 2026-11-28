@@ -14,9 +14,9 @@
    "covers/ch7.jpg": "8c2d5ecb22dd3631ebca44a02b1b57a9f3c1d859f2afa5a3567595c9d6e9816b",
    "covers/ch8.jpg": "793ef2dbc50a02a020fd5aee0199f34dae581a4a37c642c324e5f98c374bf353",
    "covers/ch9.jpg": "a9edf3c04ee8394e8163effff31a28229bdec3b92ff332ec9ce6dfca7c5a08a5",
-   "index.html": "8388e1b85df94833ce3c89a2a36d171fe366c3e7d62ad1b8d8c7529d70d85eb4"
+   "index.html": "3e1d205698a13081847e1e8a1a7a0118e59a66f1850e40e0fdd8f0c83fd216e4"
   },
-  "version": "1794693058-8144"
+  "version": "1795881848-d89b"
  },
  "ag-business": {
   "files": {
@@ -33,9 +33,9 @@
    "img/fig-6-1.png": "2507c40cdf0a30d5d8b55cfa2e74de2f2c798a04e45c79f31fbd4d04eb65da03",
    "img/fig-7-1.png": "8eb522eb528c08f8ab3f397698d3d1fe86e2c457e7a570796891a07d2eac0ca1",
    "img/fig-8-1.png": "0b7545992e808a6c700760d19e88c076c4337701acfe10abdfe062ce797a376f",
-   "index.html": "e9fb102c5b25af417a9b2ccce0d4a09544cdd7dbb40821c5fa39481cc9df2d2f"
+   "index.html": "88610443b161246f5a816685f6a786177c313cb12b2afe0adc66e0daf9abfaa3"
   },
-  "version": "1794674468-7393"
+  "version": "1795881876-8faf"
  },
  "animal-science": {
   "files": {
@@ -198,15 +198,15 @@
    "figs/embedded/emb-25-fa3acf77d2.png": "fa3acf77d2837f2db34dad8aa05985a1195f6f81e14dcbd28ff26a434506a1be",
    "figs/v020-figures.js": "ae2364663174c483e3f989dea66f88ebc1ad8d92e6e0b2a622173e28554c10df",
    "figs/v021-figures.js": "ea43bc4b97ff13e2bdfa6a310e297a7ebf890d2b9453312b2c336371b0868252",
-   "index.html": "126a9e0675838c780774548d2f84a8a537a30bbfa14de82fa3a8377b28f4483d"
+   "index.html": "32a69c76d99e8bfbac47e52d10d4b5f6ffb5a415c2eb46d74d8e9d2b9a082cba"
   },
-  "version": "1795843106-7ff0"
+  "version": "1795881880-66b7"
  },
  "computer-applications": {
   "files": {
    "index.html": null
   },
-  "version": "1795498359-8c6b"
+  "version": "1795881877-007e"
  },
  "plant-science": {
   "files": {
@@ -215,9 +215,9 @@
    "fig/fig-01-04-container-nursery.jpg": "d9026a5cf5abd513eb67b051ff9da7dd0e89bf682a81555ffecfc900b2aa2374",
    "fig/fig-01-05-sod-harvest.jpg": "8545dacc7818a2af7775618db87ef89de4e983fe24201cc6e6e6c322297f6445",
    "fig/image98.png": "b2736445f7f2e4fab675e39318400f6c0b22bbf679cc2053d1ad0e3d991bc45f",
-   "index.html": "3164a6c96e515247e9011538dfbaaf86fe32738fff4bf10b1e215583010318d5"
+   "index.html": "b20c9bfa1ba4820c84e2005591558f343eba064973f4d5be34eaf8d90e4f64d3"
   },
-  "version": "1795505456-66ab"
+  "version": "1795881878-198a"
  },
  "plant-science-lab-manual": {
   "files": {
@@ -225,8 +225,8 @@
    "fig/image2.png": "9199828aefd06ebc285685dbf2c02ccf510c56457f3a90cc87b7268520cd6013",
    "fig/image3.png": "cda548ee9b267e4dabc0750c3cbb1f97e7df15336152b1968154d906a881fc26",
    "fig/image4.png": "15f53dabdbaa20ec4931c8ed9935de32bdfb91210f9b9a3bc312e10ef42cfa3b",
-   "index.html": "568f6aa71b9ad8d73d246bea25ce691a2d5c9f44d8f0ad3a56b78dddcade3a15"
+   "index.html": "d8d723ed77b4736800d020c53df93f47e32bcd6ce649a55052e301bb9a5840ca"
   },
-  "version": "1795500017-f1bb"
+  "version": "1795881879-1ddc"
  }
 }
