@@ -1,10 +1,10 @@
 {
  "ag-011": {
   "files": {
-   "book-en.pdf": "9b6de7820ca3dd1f2c5900ae5297b4a1f1c51cd52db67f2871566d303637898f",
-   "book-es.pdf": "bffffbf96c5a686ab6b15de3f51060214f2f95bccdff86e54a97dca9621ac145",
-   "book-word-en.json": "6959fdb04cf799128e3dad4b2592400306d99b5f5f2c46418081de21294ea595",
-   "book-word-es.json": "09812d8158d1c0c0633b23d8a2e251aee42eb8f841622a249bc16452cfbb737c",
+   "book-en.pdf": "29cd9fc74cb0e28892f44606a714615d29e35c9b50f828d60ecbfdb4a2891ff9",
+   "book-es.pdf": "a5a34afc1011eca80f70e40f3262b879cca5695d9ecafc0f79dfb0aeef8b7262",
+   "book-word-en.json": "34e850283a2e9ae14e10d75463f3ce6a2a9559e9aba2eb503adf0669a54fc107",
+   "book-word-es.json": "1122d68e9362a34ad451f6bbde54bf4b3cdcba2ab234e2619fb9c98d22f01fa6",
    "covers/ch1.jpg": "a8f7b5b11a42abfcf6e980d18ce15e8e65d92a40fbd9ffae04c3b7fd3414d832",
    "covers/ch2.jpg": "11c4e83971d431b8e60833da9e26e12fe0b24b11ed7cd45202a14d94c56bee7c",
    "covers/ch3.jpg": "f42735e9cfbfb6f1170a42d6786d11cfb54ef4f321a0a46b10d2eea67e194047",
@@ -14,9 +14,9 @@
    "covers/ch7.jpg": "8c2d5ecb22dd3631ebca44a02b1b57a9f3c1d859f2afa5a3567595c9d6e9816b",
    "covers/ch8.jpg": "793ef2dbc50a02a020fd5aee0199f34dae581a4a37c642c324e5f98c374bf353",
    "covers/ch9.jpg": "a9edf3c04ee8394e8163effff31a28229bdec3b92ff332ec9ce6dfca7c5a08a5",
-   "index.html": "31281db210fd4aea1cf8beeddf70b61fb3b8e55c67472bf1be61d466f857fffa"
+   "index.html": "3799951dfc6e1d7b520d64c2d87ebaeb98ecc54ef60042c6ca3e704127de70ce"
   },
-  "version": "1796162059-b2fb"
+  "version": "1796169050-b876"
  },
  "ag-business": {
   "files": {
