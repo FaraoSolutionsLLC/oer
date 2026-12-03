@@ -33,9 +33,9 @@
    "img/fig-6-1.png": "2507c40cdf0a30d5d8b55cfa2e74de2f2c798a04e45c79f31fbd4d04eb65da03",
    "img/fig-7-1.png": "8eb522eb528c08f8ab3f397698d3d1fe86e2c457e7a570796891a07d2eac0ca1",
    "img/fig-8-1.png": "0b7545992e808a6c700760d19e88c076c4337701acfe10abdfe062ce797a376f",
-   "index.html": "88610443b161246f5a816685f6a786177c313cb12b2afe0adc66e0daf9abfaa3"
+   "index.html": "83c5b6ff66f7f06cf76e595c2c2673de356d4f7d61993aee177fa7a15a09e247"
   },
-  "version": "1795881876-8faf"
+  "version": "1796256284-638e"
  },
  "animal-science": {
   "files": {
@@ -198,15 +198,15 @@
    "figs/embedded/emb-25-fa3acf77d2.png": "fa3acf77d2837f2db34dad8aa05985a1195f6f81e14dcbd28ff26a434506a1be",
    "figs/v020-figures.js": "ae2364663174c483e3f989dea66f88ebc1ad8d92e6e0b2a622173e28554c10df",
    "figs/v021-figures.js": "ea43bc4b97ff13e2bdfa6a310e297a7ebf890d2b9453312b2c336371b0868252",
-   "index.html": "32a69c76d99e8bfbac47e52d10d4b5f6ffb5a415c2eb46d74d8e9d2b9a082cba"
+   "index.html": "291bf431bfa7dfefe396547e66948de443f5577040cce5623a6c63ff6408c730"
   },
-  "version": "1795881880-66b7"
+  "version": "1796258134-5851"
  },
  "computer-applications": {
   "files": {
-   "index.html": null
+   "index.html": "fce9fea9bec70d0e60d0ad4738e0ac3ced42ceb0422f9e3a175a92bd97265f47"
   },
-  "version": "1795881877-007e"
+  "version": "1796256948-e008"
  },
  "plant-science": {
   "files": {
@@ -215,9 +215,9 @@
    "fig/fig-01-04-container-nursery.jpg": "d9026a5cf5abd513eb67b051ff9da7dd0e89bf682a81555ffecfc900b2aa2374",
    "fig/fig-01-05-sod-harvest.jpg": "8545dacc7818a2af7775618db87ef89de4e983fe24201cc6e6e6c322297f6445",
    "fig/image98.png": "b2736445f7f2e4fab675e39318400f6c0b22bbf679cc2053d1ad0e3d991bc45f",
-   "index.html": "b20c9bfa1ba4820c84e2005591558f343eba064973f4d5be34eaf8d90e4f64d3"
+   "index.html": "111c80fdbdd0bd838e8a4510e90ef9d277db716aa148f0070e3712e41f184dbc"
   },
-  "version": "1795881878-198a"
+  "version": "1796257410-efba"
  },
  "plant-science-lab-manual": {
   "files": {
@@ -225,8 +225,8 @@
    "fig/image2.png": "9199828aefd06ebc285685dbf2c02ccf510c56457f3a90cc87b7268520cd6013",
    "fig/image3.png": "cda548ee9b267e4dabc0750c3cbb1f97e7df15336152b1968154d906a881fc26",
    "fig/image4.png": "15f53dabdbaa20ec4931c8ed9935de32bdfb91210f9b9a3bc312e10ef42cfa3b",
-   "index.html": "d8d723ed77b4736800d020c53df93f47e32bcd6ce649a55052e301bb9a5840ca"
+   "index.html": "42b815afcfa14af9dfb185c88135c11dfbe03fc41604e52ef64ab417c22f3fab"
   },
-  "version": "1795881879-1ddc"
+  "version": "1796257411-ab36"
  }
 }
